@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name              LinkSwift
 // @namespace         github.com/hmjz100
-// @version           1.1.4
+// @version           1.1.4-mdm.2
 // @author            Hmjz100、油小猴
 // @icon              data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBkPSJNMTAzLjYgMTA3LjRjMy41LTIuMiA4LjktNi4xIDEzLjgtMTIuNXM3LjMtMTIuNSA4LjUtMTYuNWMuNS0xLjcgMi4yLTcuNSAyLjItMTQuNyAwLTEwLjEtMy4zLTI1LjEtMTUuNC0zNi44LTE0LjUtMTQtMzIuMS0xNC4zLTM1LjctMTQuMy04IDAtMTUuNyAxLjktMjIuNiA1LjJDNDQgMjMgMzUuNyAzMS40IDMwLjggNDEuN2MtMS4zIDIuOC00IDQuNy03LjEgNS00IC4zLTcuNSA0LjQtOC45IDkuNi0uNSAxLjktMS42IDMuNS0zLjEgNC43QzQuNCA2Ni44IDAgNzUuNyAwIDg1YzAgNi44IDIuMyAxMy4xIDYuMSAxOC4yIDUuNSA3LjQgMTQuMiAxMi4yIDI0IDEyLjJoNDcuMWM0LjQgMCAxMS0uNSAxOC4zLTMuNSAzLjItMS40IDUuOS0zIDguMS00LjV6IiBmaWxsPSIjQTA5OUYwIi8+PHBhdGggZD0iTTExOS44IDY0LjNjLjEtMTcuMS0xMC40LTI4LTEyLjUtMzAuMUM5NSAyMi4xIDc5LjkgMjEuOCA3Ni45IDIxLjhjLTE3LjYgMC0zMy4zIDEwLjUtMzkuOSAyNi43LS42IDEuMy0xLjggMi4zLTMuNCAyLjNoLS40Yy01LjggMC0xMC42IDQuOC0xMC42IDEwLjd2LjVjMCAxLjQtLjggMi42LTEuOSAzLjNDMTMuNCA2OSA4LjggNzYuOCA4LjggODVjMCAxMi4yIDkuOSAyMi4zIDIyLjIgMjIuM2g0NS4yYzMuNi0uMSAxNy42LS45IDI5LjYtMTIgMi45LTIuOCAxMy45LTEzLjcgMTQtMzF6IiBmaWxsPSIjNTc0QUI4Ii8+PHBhdGggZD0iTTExMC44IDU3LjRsLjIgMy4zYzAgMS4zLTEuMSAyLjQtMi4zIDIuNC0xLjMgMC0yLjMtMS4xLTIuMy0yLjRsLS4xLTIuOHYtLjNjMC0xLjIuOS0yLjIgMi4xLTIuM2guM2MuNyAwIDEuMy4zIDEuNy43LS4yLjEuMy41LjQgMS40em0tMy4zLTEwLjNjMCAxLjItMSAyLjMtMi4yIDIuM2gtLjFjLS44IDAtMS42LS41LTItMS4yLTQuNi04LjMtMTMuMy0xMy41LTIyLjgtMTMuNS0xLjIgMC0yLjMtMS0yLjMtMi4ydi0uMWMwLTEuMiAxLTIuMyAyLjItMi4zaC4xYTMwLjM3IDMwLjM3IDAgMCAxIDE1LjggNC40YzQuNiAyLjggOC40IDYuOCAxMS4xIDExLjUuMS4zLjIuNy4yIDEuMXpNODguMyA3My44TDczLjUgOTMuMmMtMS41IDEuOS0zLjUgMy4xLTUuNyAzLjVoLS4yYy0uNC4xLS44LjEtMS4yLjEtLjYgMC0xLjEtLjEtMS42LS4yLTIuMi0uNC00LjItMS43LTUuNi0zLjVMNDQuMyA3My45Yy0yLTIuNi0yLjUtNS40LTEuNC03LjcuMS0uMS4xLS4yLjItLjIgMS4yLTIgMy41LTMuMiA2LjQtMy4yaDYuNnYtNS43YzAtNi44IDQuNy0xMiAxMC45LTEyIDQuOCAwIDguNSAyLjYgMTAuMyA3LjIuNSAxLjMtLjIgMi43LTEuNSAzLjJzLTIuOC0uMS0zLjMtMS40Yy0xLjEtMi43LTIuOS00LTUuNS00LTMuNSAwLTYgMy02IDd2OC4xYzAgLjUtLjIgMS0uNiAxLjQtLjYuNy0xLjcgMS4xLTIuNiAxLjFoLTguNGMtMS4zIDAtMiAuNC0yLjEuNy0uMi40IDAgMS4zLjkgMi40TDYzLjEgOTBjLjkgMS4yIDIuMSAxLjggMy4zIDEuOHMyLjMtLjYgMy4xLTEuN2wxNC44LTE5LjNjLjktMS4xIDEuMS0yIC45LTIuNC0uMi0uMy0uOS0uNy0yLjEtLjdoLTcuNmMtLjkgMC0xLjctLjUtMi4xLTEuMi0uMy0uNC0uNC0uOC0uNC0xLjMgMC0xLjQgMS4xLTIuNSAyLjUtMi41aDcuNmMzLjEgMCA1LjUgMS4zIDYuNiAzLjVsLjMuN2MuNyAyLjEuMSA0LjYtMS43IDYuOXoiIGZpbGw9IiNmZmYiLz48L3N2Zz4=
 // @description       (｡>ᴗ•)✧《也许同类型中最好用？》系列 - 一个基于 JavaScript 的网盘文件下载地址获取工具✨，基于【网盘直链下载助手】修改 | 支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 光鸭云盘 / 夸克网盘 / UC网盘 / 123云盘 九大网盘 | 开源・自用・去广 | 改界面・添功能・修Bug | 既超越原版，亦是同类中最好用版本！👋
@@ -61,8 +61,10 @@
 // @match             *://*.123865.com/*
 // @match             *://*.123952.com/*
 // @match             *://*.123912.com/*
+// @match             *://115.com/*
 // @connect           *
 // @connect           localhost
+// @connect           127.0.0.1
 // @connect           baidu.com
 // @connect           baidupcs.com
 // @connect           aliyundrive.com
@@ -85,6 +87,9 @@
 // @connect           123952.com
 // @connect           123912.com
 // @connect           cjjd19.com
+// @connect           115.com
+// @connect           webapi.115.com
+// @connect           proapi.115.com
 // @grant             unsafeWindow
 // @grant             window.close
 // @grant             GM_xmlhttpRequest
@@ -254,6 +259,10 @@
 					abdm: {
 						title: "ABDM 下载",
 						footer: `<p>适用于 <a href="https://abdownloadmanager.com/" target="_blank" class="pl-a" data-no-instant="1"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-link"></use></svg>AB Download Manager</a></p>`
+					},
+					mdm: {
+						title: "MDM 下载",
+						footer: `<p>适用于 <a href="https://github.com/anefzaoui/misterdownloadmanager" target="_blank" class="pl-a" data-no-instant="1"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-link"></use></svg>Mister Download Manager (MDM)</a></p>`
 					}
 				},
 				copy: {
@@ -463,6 +472,20 @@
 			},
 			dom: {
 				enhance: `+<br/>此方式的下载请求<b>不会</b>被 IDM 捕获。`,
+				normal: `+<br/>此方式的下载请求<b>可能会</b>被 IDM 捕获。`
+			}
+		},
+		$pan115: {
+			api: {
+				listFolder: "https://webapi.115.com/files",
+				getLink: "https://proapi.115.com/app/chrome/downurl"
+			},
+			mount: {
+				home: "[data-netdisk-toolbar] > :first-child",
+				selection: ".sticky .absolute.top-0.left-0.right-0"
+			},
+			dom: {
+				enhance: `+<br/>此方式可以自动设置用户代理(UA)，然后下载。<br/>此方式的下载请求<b>不会</b>被 IDM 捕获。`,
 				normal: `+<br/>此方式的下载请求<b>可能会</b>被 IDM 捕获。`
 			}
 		}
@@ -1562,6 +1585,68 @@
 		},
 
 		/**
+		 * Mister Download Manager (MDM) aria2 RPC 服务测试
+		 * @description 验证 MDM 内置的 aria2 兼容 `JSON-RPC` 接口与密钥可用性
+		 * @param {String} domain - 服务域名
+		 * @param {String} port - 服务端口
+		 * @param {String} path - RPC 路径
+		 * @param {String} token - 认证密钥（Secret）
+		 * @returns {Promise<"success"|"fail">} 连接状态结果
+		 */
+		async testConnectToMDM(domain, port, path, token) {
+			return new Promise((resolve) => {
+				const cleanDomain = String(domain ?? "").trim().replace(/\/+$/, "");
+				const cleanPort = String(port ?? "").trim();
+				let cleanPath = String(path || "/jsonrpc").trim();
+				if (!cleanPath.startsWith("/")) cleanPath = `/${cleanPath}`;
+				const cleanToken = String(token ?? "").trim();
+				if (!cleanDomain || !cleanPort || !cleanToken) {
+					base.console.error("【LinkSwift】MDMTest\n参数不完整：服务主机、端口与服务密钥（Secret）均为必填项");
+					return resolve("fail");
+				}
+				const url = `${cleanDomain}:${cleanPort}${cleanPath}`;
+				const rpcData = {
+					id: new Date().getTime(),
+					jsonrpc: "2.0",
+					method: "aria2.getVersion",
+					params: [`token:${cleanToken}`]
+				};
+				base.xmlHttpRequest({
+					method: "POST",
+					url,
+					headers: { "Accept": "application/json", "Content-Type": "application/json;charset=UTF-8" },
+					data: JSON.stringify(rpcData),
+					responseType: "json",
+					anonymous: false,
+					onloadstart() {
+						base.console.info("【LinkSwift】Post(start) MDMTest\n请求地址：" + url + "\n请求内容：", { ...rpcData, params: ["token:***"] });
+					},
+					onload(res) {
+						let body = res.response;
+						if (!body && res.responseText) {
+							try { body = JSON.parse(res.responseText); } catch { }
+						}
+						base.console.info("【LinkSwift】Post(load) MDMTest\n请求地址：" + url + "\n状态码：" + res.status + "\n请求结果：", body ?? res.responseText);
+						if (!body || body.error || !body.result) {
+							if (res.status === 403) {
+								base.console.error("【LinkSwift】MDMTest\n请求被拒绝 (HTTP 403)：请在 MDM 的 Options → Remote → aria2 RPC 中勾选 \"Let web pages use it\"");
+							} else if (body?.error?.message) {
+								base.console.error("【LinkSwift】MDMTest\n接口返回错误：", body.error.message);
+							}
+							return resolve("fail");
+						}
+						base.console.info("【LinkSwift】MDMTest\n已连接：", body.result?.server || body.result?.version || "MDM");
+						resolve("success");
+					},
+					onerror(error) {
+						base.console.error("【LinkSwift】Post(error) MDMTest\n请求失败", error);
+						resolve("fail");
+					},
+				});
+			});
+		},
+
+		/**
 		 * 重置请求相关数据
 		 * @author 油小猴
 		 * @description 中止所有进行中的请求，清除进度记录和定时器
@@ -2312,6 +2397,19 @@
 					]
 				},
 				{
+					name: "setting_mdm_rpc",
+					value: [
+						{
+							domain: "http://127.0.0.1",
+							port: "6800",
+							path: "/jsonrpc",
+							token: "",
+							dir: "",
+							default: true
+						}
+					]
+				},
+				{
 					name: "setting_curl_terminal",
 					value: "wc"
 				},
@@ -2420,6 +2518,10 @@
 					<div>AB Download Manager 服务器</div>
 					<button action="settings" type="abdm" class="${mount} btn default" data-back-to-setting="true"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-plug"/></svg><span>配置</span></button>
 				</label>
+				<label class="${mount} setting-item tip mdm" data-title="有关 Mister Download Manager (MDM) 远程服务的配置">
+					<div>MDM 服务器</div>
+					<button action="settings" type="mdm" class="${mount} btn default" data-back-to-setting="true"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-plug"/></svg><span>配置</span></button>
+				</label>
 				<label class="${mount} setting-item curl">
 					<div>终端类型</div>
 					<select name="terminal" class="${mount} input swal2-select">
@@ -2442,7 +2544,7 @@
 				didOpen: (toast) => {
 					const element = $(toast);
 					if (target?.data?.().some(key => key.startsWith("backTo"))) element.find(".swal2-close").addClass(`${mount} tip`).attr("data-title", "返回上页").css({ "left": "10px", "right": "auto" }).text("◃");
-					if (target?.data?.("back-to-downloads")) element.find(".aria2, .bitcomet, .abdm, .other").hide();
+					if (target?.data?.("back-to-downloads")) element.find(".aria2, .bitcomet, .abdm, .mdm, .other").hide();
 				},
 				willClose: () => {
 					if (target?.data?.("back-to-downloads")) base.showMainDialog(config.base.dom.method[temp.mode].title, download.generateDOM(true), config.base.dom.method[temp.mode].footer);
@@ -2737,6 +2839,88 @@
 						ABSelected[0].default = true;
 						base.setValue("setting_abdm_rpc", ABSelected);
 						ABSelected = ABList[0];
+					}
+				},
+				willClose: () => {
+					if (target?.data?.("back-to-setting")) base.showSetting();
+					if (target?.data?.("back-to-downloads")) base.showMainDialog(config.base.dom.method[temp.mode].title, download.generateDOM(true), config.base.dom.method[temp.mode].footer);
+				},
+			});
+		},
+
+		/**
+		 * 显示 Mister Download Manager (MDM) 服务设置界面
+		 * @description 通过 MDM 内置 aria2 兼容 JSON-RPC 接口推送下载
+		 */
+		showMDMSetting(target) {
+			const MDMList = base.getValue("setting_mdm_rpc");
+			const MDMOptions = MDMList.map((item, index) => {
+				return `<option value="${index}"${item.default ? " selected" : ""}>${item.domain}:${item.port}${item.path || ""}</option>`;
+			}).join("");
+			let MDMSelected = MDMList.find(i => i.default);
+			const MDMSetting = `<div style="text-align:center;">适用于 Mister Download Manager (MDM) 推送下载</div>
+				<label class="${mount} setting-item">
+					<div>默认配置</div>
+					<div>
+						<select class="${mount} input swal2-select listener-rpc-select" data-type="mdm" style="max-width:50%;min-width:auto">
+							${MDMOptions}<option value="new">+ 创建新项目</option>
+						</select>
+						<button class="${mount} btn danger listener-rpc-delete" data-type="mdm"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-x-mark"/></svg><span>删除</span></button>
+						<button class="${mount} btn listener-rpc-test" data-type="mdm" style="margin-left:0"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-plug"/></svg><span>测试</span></button>
+					</div>
+				</label>
+				<label class="${mount} setting-item">
+					<div>服务主机</div>
+					<input type="text" autocomplete="off" placeholder="主机地址，默认 http://127.0.0.1" class="${mount} input swal2-input listener-rpc-input" data-type="mdm.domain" value="">
+				</label>
+				<label class="${mount} setting-item">
+					<div>服务端口</div>
+					<input type="text" autocomplete="off" placeholder="MDM 默认端口为 6800" class="${mount} input swal2-input listener-rpc-input" data-type="mdm.port" value="">
+				</label>
+				<label class="${mount} setting-item">
+					<div>服务路径</div>
+					<input type="text" autocomplete="off" placeholder="MDM 默认路径为 /jsonrpc" class="${mount} input swal2-input listener-rpc-input" data-type="mdm.path" value="">
+				</label>
+				<label class="${mount} setting-item">
+					<div>服务密钥</div>
+					<input type="text" autocomplete="off" placeholder="必填，从 MDM 设置中复制 Secret" class="${mount} input swal2-input listener-rpc-input" data-type="mdm.token" value="">
+				</label>
+				<label class="${mount} setting-item">
+					<div>存储路径</div>
+					<input type="text" autocomplete="off" placeholder="留空使用 MDM 分类目录；若填写须位于 MDM 下载目录内" class="${mount} input swal2-input listener-rpc-input" data-type="mdm.dir" value="">
+				</label>
+				<div style="margin-top:1em;text-align:start">
+					<p>配置步骤：</p>
+					<ol class="list">
+						<li>打开 MDM → Options（选项）→ Remote（远程）→ aria2 RPC...；</li>
+						<li>勾选 Answer aria2 RPC calls，点击 Copy secret 复制密钥并填入上方“服务密钥”，点击 OK 保存；</li>
+						<li>点击上方“测试”按钮验证连接；若浏览器因跨域返回 403，请在 MDM 中同时勾选 Let web pages use it；</li>
+						<li>“存储路径”建议留空（按 MDM 默认分类目录保存）；若自定义路径，须填写 MDM 已配置下载目录或其子目录。</li>
+					</ol>
+				</div><style>ol.list{list-style:inside decimal-leading-zero!important;margin:0;padding:0}ol.list li{list-style:inherit}ol.list:before{content:"";display:none}</style>`;
+			Swal.fire({
+				...temp.swalDefault,
+				title: "MDM 服务设置",
+				html: MDMSetting,
+				icon: "info",
+				iconHtml: "⚙︎",
+				allowOutsideClick: false,
+				showCloseButton: true,
+				showConfirmButton: false,
+				footer: `<p><a href="&#104;&#116;&#116;&#112;&#115;&#58;&#47;&#47;&#103;&#105;&#116;&#104;&#117;&#98;&#46;&#99;&#111;&#109;&#47;&#104;&#109;&#106;&#122;&#49;&#48;&#48;&#47;&#76;&#105;&#110;&#107;&#83;&#119;&#105;&#102;&#116;" target="_blank" class="pl-a"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-star"></use></svg>&#76;&#105;&#110;&#107;&#83;&#119;&#105;&#102;&#116;</a>&#32;&#30001;&#32;<a href="&#104;&#116;&#116;&#112;&#115;&#58;&#47;&#47;&#103;&#105;&#116;&#104;&#117;&#98;&#46;&#99;&#111;&#109;&#47;&#104;&#109;&#106;&#122;&#49;&#48;&#48;" target="_blank" class="pl-a">&#104;&#109;&#106;&#122;&#49;&#48;&#48;</a>&#32;&#21046;&#20316;</p><p>${config.base.dom.footer}</p>`,
+				didOpen: (toast) => {
+					const element = $(toast);
+					if (Object.keys(target.data()).some(key => key.startsWith("backTo"))) element.find(".swal2-close").addClass(`${mount} tip`).attr("data-title", "返回上页").css({ "left": "10px", "right": "auto" }).text("◃");
+					if (!MDMSelected && MDMList.length > 0) {
+						MDMList[0].default = true;
+						base.setValue("setting_mdm_rpc", MDMList);
+						MDMSelected = MDMList[0];
+					}
+					if (MDMSelected) {
+						element.find(".listener-rpc-input").each((_, input) => {
+							const type = $(input).data("type").split(".")[1];
+							$(input).val(MDMSelected[type] || "");
+						});
 					}
 				},
 				willClose: () => {
@@ -3570,6 +3754,7 @@
 					case "aria2": base.showAria2Setting(target); break;
 					case "bitcomet": base.showBitcometSetting(target); break;
 					case "abdm": base.showABDMSetting(target); break;
+					case "mdm": base.showMDMSetting(target); break;
 					default: break;
 				}
 			});
@@ -3675,6 +3860,12 @@
 						const domain = selected.domain,
 							port = selected.port;
 						result = await base.testConnectToABDM(domain, port);
+					} else if (type === "mdm") {
+						const domain = selected.domain,
+							port = selected.port,
+							path = selected.path,
+							token = selected.token;
+						result = await base.testConnectToMDM(domain, port, path, token);
 					}
 					if (result === "success") {
 						text.html("成功");
@@ -3704,6 +3895,9 @@
 			});
 			$doc.on("click", ".listener-open-abdm-setting", (e) => {
 				base.showABDMSetting(e);
+			});
+			$doc.on("click", ".listener-open-mdm-setting", (e) => {
+				base.showMDMSetting(e);
 			});
 			$doc.on("click", ".listener-open-updatelog", () => {
 				base.showUpdate();
@@ -4554,6 +4748,59 @@ header[style="display:none;"]~.pl-button {
 	padding: 10px 20px !important
 }
 
+.pan115-button {
+	display: inline-flex !important;
+	position: relative;
+	align-items: center;
+	justify-content: center;
+	gap: 6px !important;
+	box-sizing: border-box !important;
+	height: 32px !important;
+	padding: 0 14px !important;
+	border: 0 solid transparent !important;
+	border-radius: 6px !important;
+	background: var(--pl-c) !important;
+	background-color: var(--pl-c) !important;
+	color: #FFF !important;
+	font-size: 14px !important;
+	font-weight: 500 !important;
+	line-height: 1 !important;
+	white-space: nowrap;
+	flex-shrink: 0;
+	cursor: pointer;
+	transition: background .2s;
+	will-change: background
+}
+
+.pan115-button:hover {
+	z-index: 9999;
+	background: var(--pl-c-b0) !important;
+	background-color: var(--pl-c-b0) !important
+}
+
+.pan115-button.pan115-selection {
+	height: 30px !important;
+	padding: 0 12px !important;
+	margin: 0 8px 0 4px !important;
+	font-size: 13px !important
+}
+
+.pan115-button .pl-dropdown-menu {
+	top: 100%;
+	left: 0;
+	margin-top: 0;
+	z-index: 9999
+}
+
+.pan115-button .pl-dropdown-menu::before {
+	content: "";
+	position: absolute;
+	top: -6px;
+	left: 0;
+	right: 0;
+	height: 6px
+}
+
 .${mount}.input {
 	margin: 0;
 	padding: 8px 10px !important;
@@ -5103,6 +5350,7 @@ button.downloadSubtitle:disabled {
 						case "aria2": res = await download.tools.sendTo.aria2(link, name, headers); break;
 						case "bitcomet": res = await download.tools.sendTo.bitcomet(link, name, headers); break;
 						case "abdm": res = await download.tools.sendTo.abdm(link, name, headers); break;
+						case "mdm": res = await download.tools.sendTo.mdm(link, name, headers); break;
 						default: break;
 					}
 				} catch (e) {
@@ -5302,6 +5550,14 @@ button.downloadSubtitle:disabled {
 							<button action="sendto" type="abdm" class="link ${mount} btn default mini"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-up"/></svg><span>推送地址到 ABDM 下载器</span></button>
 						</div>`);
 					}
+					if (temp.mode === "mdm") {
+						content.find(`.${mount}.main`).append(`<div class="item" data-index="${i}">
+
+							<div class="${mount} name tip" data-size="${size}"><div class="name">${name}</div><div class="size">${base.sizeFormat(size)}</div></div>
+
+							<button action="sendto" type="mdm" class="link ${mount} btn default mini"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-up"/></svg><span>推送地址到 MDM 下载器</span></button>
+						</div>`);
+					}
 				}
 			});
 			allLink = (allLink ? allLink.join("\r\n") : "")
@@ -5342,6 +5598,12 @@ button.downloadSubtitle:disabled {
 
 				content.find(`.${mount}.extra`).append(`<button action="settings" type="abdm" class="${mount} btn warning mini tip" data-title="${rpc.domain + ":" + rpc.port}" data-back-to-downloads="true"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-gear"/></svg>修改服务参数</button>`);
 				if (files.length >= 2) content.find(`.${mount}.extra`).append(`<button action="all" type="sendto.abdm" class="${mount} btn default mini"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-up"/></svg>全部推送至下载器</button>`);
+			} else if (temp.mode === "mdm") {
+				const rpcList = base.getValue("setting_mdm_rpc") || [];
+				const rpc = rpcList.find(i => i.default) || rpcList[0] || { domain: "http://127.0.0.1", port: "6800", path: "/jsonrpc" };
+
+				content.find(`.${mount}.extra`).append(`<button action="settings" type="mdm" class="${mount} btn warning mini tip" data-title="${rpc.domain + ":" + rpc.port + (rpc.path || "/jsonrpc")}" data-back-to-downloads="true"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-gear"/></svg>修改服务参数</button>`);
+				if (files.length >= 2) content.find(`.${mount}.extra`).append(`<button action="all" type="sendto.mdm" class="${mount} btn default mini"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-up"/></svg>全部推送至下载器</button>`);
 			}
 			function updateTooltip($element, value) {
 				if (!value) return;
@@ -5665,6 +5927,83 @@ button.downloadSubtitle:disabled {
 						const res = await base.post(url, data, { "Content-Type": "application/json;charset=UTF-8", "X-Api-Key": rpc.key }, "text", false);
 						if (res === "OK") return "success";
 						return "fail";
+					});
+				},
+				/**
+				 * 发送地址到 Mister Download Manager (MDM) 下载器
+				 * @description 通过 MDM 内置 aria2 兼容 JSON-RPC 接口推送下载任务
+				 * @param {String} link - 下载地址
+				 * @param {String} filename - 文件名
+				 * @param {Object} [headers] - 请求头对象（可选）
+				 * @returns {Promise<"success"|"fail">} 发送态结果
+				 */
+				async mdm(link, filename, headers) {
+					if (!this.mdm.lock) this.mdm.lock = Promise.resolve();
+					return this.mdm.lock = this.mdm.lock.then(async () => {
+						try {
+							const list = base.getValue("setting_mdm_rpc") || [];
+							const selected = list.find(i => i.default) || list[0];
+							const cleanDomain = String(selected?.domain ?? "").trim().replace(/\/+$/, "");
+							const cleanPort = String(selected?.port ?? "").trim();
+							let cleanPath = String(selected?.path || "/jsonrpc").trim();
+							if (!cleanPath.startsWith("/")) cleanPath = `/${cleanPath}`;
+							const cleanToken = String(selected?.token ?? "").trim();
+							if (!cleanDomain || !cleanPort || !cleanToken) {
+								base.console.error("【LinkSwift】MDM 推送失败：请先配置 MDM 服务密钥（Secret）及地址");
+								return "fail";
+							}
+							const cleanLine = (v) => String(v ?? "").replace(/[\r\n]+/g, " ").trim();
+							headers = base.standHeaders(headers, true, false);
+							const header_parts = [];
+							let ua = "";
+							let ref = "";
+							for (const [key, value] of Object.entries(headers)) {
+								const lower = key.toLowerCase();
+								if (lower === "host" || lower === "content-length") continue;
+								if (Array.isArray(value)) {
+									if (lower === "cookie") {
+										const joined = value.map(cleanLine).filter(Boolean).join("; ");
+										if (joined) header_parts.push(`${key}: ${joined}`);
+									} else {
+										for (const item of value) {
+											const cleaned = cleanLine(item);
+											if (cleaned) header_parts.push(`${key}: ${cleaned}`);
+										}
+									}
+									const first = cleanLine(value[0]);
+									if (lower === "user-agent" && first) ua = first;
+									if (lower === "referer" && first) ref = first;
+								} else {
+									const cleaned = cleanLine(value);
+									if (!cleaned) continue;
+									header_parts.push(`${key}: ${cleaned}`);
+									if (lower === "user-agent") ua = cleaned;
+									if (lower === "referer") ref = cleaned;
+								}
+							}
+							const url = `${cleanDomain}:${cleanPort}${cleanPath}`;
+							const dir = cleanLine(selected?.dir);
+							const options = {
+								...(dir ? { dir } : {}),
+								...(ua ? { "user-agent": ua } : {}),
+								referer: ref || `${location.origin}/`,
+								out: cleanLine(filename),
+								header: header_parts
+							};
+							const data = {
+								id: new Date().getTime(),
+								jsonrpc: "2.0",
+								method: "aria2.addUri",
+								params: [`token:${cleanToken}`, [link], options]
+							};
+							const res = await base.post(url, data, { "Accept": "application/json", "Content-Type": "application/json;charset=UTF-8" }, "json", false);
+							if (res && typeof res === "object" && res.result) return "success";
+							base.console.error("【LinkSwift】MDM 推送失败：", res?.error ?? res);
+							return "fail";
+						} catch (e) {
+							base.console.error("【LinkSwift】MDM 推送失败：", e);
+							return "fail";
+						}
 					});
 				},
 			},
@@ -6179,6 +6518,7 @@ button.downloadSubtitle:disabled {
 				const $button = $(`<div class="g-dropdown-button pl-button">
 					<div class="g-button g-button-blue color-button"><span class="g-button-right"><em class="icon icon-download" style="color:#FFF;"></em><span class="text" style="width:60px;">下载助手</span></span></div>
 					<div class="menu" style="color:${temp.color};border-color:${temp.color};width:auto;z-index:41;">
+						<div class="g-button-menu pl-button-mode" data-mode="mdm"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>MDM 下载</span></div>
 						<div class="g-button-menu pl-button-mode" data-mode="api"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-downward"/></svg><span>API 下载</span></div>
 						<div class="g-button-menu pl-button-mode" data-mode="curl"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-plug"/></svg><span>cURL 下载</span></div>
 						<div class="g-button-menu pl-button-mode" data-mode="aria2"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>Aria2 下载</span></div>
@@ -6202,6 +6542,7 @@ button.downloadSubtitle:disabled {
 							<span>下载助手</span>
 						</button>
 						<ul class="dropdown-list nd-common-float-menu pl-dropdown-menu">
+							<li class="sub cursor-p pl-button-mode" data-mode="mdm"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>MDM 下载</span></li>
 							<li class="sub cursor-p pl-button-mode" data-mode="api"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-downward"/></svg><span>API 下载</span></li>
 							<li class="sub cursor-p pl-button-mode" data-mode="curl"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-plug"/></svg><span>cURL 下载</span></li>
 							<li class="sub cursor-p pl-button-mode" data-mode="aria2"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>Aria2 下载</span></li>
@@ -6245,6 +6586,7 @@ button.downloadSubtitle:disabled {
 					</span>
 					<ul class="dropdown-list nd-common-float-menu pl-dropdown-menu" style="top:37px">
 						<li class="sub cursor-p pl-button-mode pl-button-save"><em class="icon noicon-zhuancun_bai" style="width:15px"></em><span>保存后下载</span></li>
+						<li class="sub cursor-p pl-button-mode" data-mode="mdm"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>MDM 下载</span></li>
 						<li class="sub cursor-p pl-button-mode" data-mode="api"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-downward"/></svg><span>API 下载</span></li>
 						<li class="sub cursor-p pl-button-mode" data-mode="curl"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-plug"/></svg><span>cURL 下载</span></li>
 						<li class="sub cursor-p pl-button-mode" data-mode="aria2"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>Aria2 下载</span></li>
@@ -6266,6 +6608,7 @@ button.downloadSubtitle:disabled {
 					<span class="wp-base-button__content">下载助手</span>
 					<ul class="pl-dropdown-menu reverse" style="bottom:34px">
 						<li class="sub cursor-p pl-button-mode pl-button-save"><svg class="pl-icon" aria-hidden="true"><use xlink:href="#wp-icon-save-disk"></use></svg><span>保存后下载</span></li>
+						<li class="sub cursor-p pl-button-mode" data-mode="mdm"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>MDM 下载</span></li>
 						<li class="sub cursor-p pl-button-mode" data-mode="api"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-downward"/></svg><span>API 下载</span></li>
 						<li class="sub cursor-p pl-button-mode" data-mode="curl"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-plug"/></svg><span>cURL 下载</span></li>
 						<li class="sub cursor-p pl-button-mode" data-mode="aria2"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>Aria2 下载</span></li>
@@ -6886,6 +7229,7 @@ button.downloadSubtitle:disabled {
 				const $button = $(`<div class="ali-button pl-button">
 					<span data-role="icon" data-render-as="svg" class="icon" style="display:flex;align-items:center">${temp.main.svg}下载助手</span>
 					<ul class="pl-dropdown-menu" style="top:30px; right:0;">
+						<li class="pl-button-mode" data-mode="mdm"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>MDM 下载</span></li>
 						<li class="pl-button-mode" data-mode="api"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-downward"/></svg><span>API 下载</span></li>
 						<li class="pl-button-mode" data-mode="curl"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-plug"/></svg><span>cURL 下载</span></li>
 						<li class="pl-button-mode" data-mode="aria2"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>Aria2 下载</span></li>
@@ -7160,6 +7504,7 @@ button.downloadSubtitle:disabled {
 				const $button = $(`<div class="pl-button mcloud-button btn-top">
 					<span class="mcloud-btn">下载助手</span>
 					<ul class="pl-dropdown-menu" style="top:36px; left:0; letter-spacing:normal;">
+						<li class="pl-button-mode" data-mode="mdm"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>MDM 下载</span></li>
 						<li class="pl-button-mode" data-mode="api"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-downward"/></svg><span>API 下载</span></li>
 						<li class="pl-button-mode" data-mode="curl"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-plug"/></svg><span>cURL 下载</span></li>
 						<li class="pl-button-mode" data-mode="aria2"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>Aria2 下载</span></li>
@@ -7434,6 +7779,7 @@ button.downloadSubtitle:disabled {
 					</svg>
 				</i>
 				<ul class="pl-dropdown-menu">
+					<li class="pl-button-mode" data-mode="mdm"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>MDM 下载</span></li>
 					<li class="pl-button-mode" data-mode="api"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-downward"/></svg><span>API 下载</span></li>
 					<li class="pl-button-mode" data-mode="curl"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-plug"/></svg><span>cURL 下载</span></li>
 					<li class="pl-button-mode" data-mode="aria2"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>Aria2 下载</span></li>
@@ -7647,6 +7993,7 @@ button.downloadSubtitle:disabled {
 				if ($(".pl-button").length > 0 || !temp.page || temp.page !== "home") return;
 				const $button = $(`<div class="xunlei-button pl-button"><i class="xlpfont xlp-download"></i><span style="font-size:13px;margin-left:6px;">下载助手</span>
 					<ul class="pl-dropdown-menu" style="top:34px;">
+						<li class="pl-button-mode" data-mode="mdm"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>MDM 下载</span></li>
 						<li class="pl-button-mode" data-mode="api"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-downward"/></svg><span>API 下载</span></li>
 						<li class="pl-button-mode" data-mode="curl"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-plug"/></svg><span>cURL 下载</span></li>
 						<li class="pl-button-mode" data-mode="aria2"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>Aria2 下载</span></li>
@@ -7987,6 +8334,7 @@ button.downloadSubtitle:disabled {
 		addButton() {
 			const $button = $(`<button class="ant-btn ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-dropdown-trigger guangya-button pl-button">${this.svg}<span>下载助手</span>
 				<ul class="pl-dropdown-menu">
+					<li class="pl-button-mode" data-mode="mdm"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>MDM 下载</span></li>
 					<li class="pl-button-mode" data-mode="api"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-downward"/></svg><span>API 下载</span></li>
 					<li class="pl-button-mode" data-mode="curl"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-plug"/></svg><span>cURL 下载</span></li>
 					<li class="pl-button-mode" data-mode="aria2"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>Aria2 下载</span></li>
@@ -8322,6 +8670,7 @@ button.downloadSubtitle:disabled {
 				const $button = $(`<div class="ant-dropdown-trigger pl-button" style="display: inline-block;">
 					<div class="ant-upload ant-upload-select ant-upload-select-text">
 						<ul class="pl-dropdown-menu" style="top:35px">
+							<li class="pl-button-mode" data-mode="mdm"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>MDM 下载</span></li>
 							<li class="pl-button-mode" data-mode="api"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-downward"/></svg><span>API 下载</span></li>
 							<li class="pl-button-mode" data-mode="curl"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-plug"/></svg><span>cURL 下载</span></li>
 							<li class="pl-button-mode" data-mode="aria2"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>Aria2 下载</span></li>
@@ -8346,6 +8695,7 @@ button.downloadSubtitle:disabled {
 				const $button = $(`<button class="ant-btn btn-file ant-btn-primary pl-button quark-button">
 					<img class="btn-icon" src="${temp.main.svg}"><span>下载助手</span>
 					<ul class="pl-dropdown-menu reverse" style="bottom:22px;left:0">
+						<li class="pl-button-mode" data-mode="mdm"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>MDM 下载</span></li>
 						<li class="pl-button-mode" data-mode="api"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-downward"/></svg><span>API 下载</span></li>
 						<li class="pl-button-mode" data-mode="curl"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-plug"/></svg><span>cURL 下载</span></li>
 						<li class="pl-button-mode" data-mode="aria2"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>Aria2 下载</span></li>
@@ -8634,6 +8984,7 @@ button.downloadSubtitle:disabled {
 						<img class="uc-btn-icon" src="${temp.main.svg}"><span>下载助手</span>
 					</button>
 					<ul class="pl-dropdown-menu" style="top:39px;">
+						<li class="pl-button-mode" data-mode="mdm"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>MDM 下载</span></li>
 						<li class="pl-button-mode" data-mode="api"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-downward"/></svg><span>API 下载</span></li>
 						<li class="pl-button-mode" data-mode="curl"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-plug"/></svg><span>cURL 下载</span></li>
 						<li class="pl-button-mode" data-mode="aria2"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>Aria2 下载</span></li>
@@ -8655,6 +9006,7 @@ button.downloadSubtitle:disabled {
 						<img class="uc-btn-icon" src="${temp.main.svg}"><span>下载助手</span>
 					</button>
 					<ul class="pl-dropdown-menu">
+						<li class="pl-button-mode" data-mode="mdm"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>MDM 下载</span></li>
 						<li class="pl-button-mode" data-mode="api"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-downward"/></svg><span>API 下载</span></li>
 						<li class="pl-button-mode" data-mode="curl"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-plug"/></svg><span>cURL 下载</span></li>
 						<li class="pl-button-mode" data-mode="aria2"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>Aria2 下载</span></li>
@@ -9205,6 +9557,7 @@ button.downloadSubtitle:disabled {
 					<svg class="icon home-operator-icon-upload" aria-hidden="true"><use xlink:href="#general_download_16_1"></use></svg>
 					<span>下载助手</span>
 					<ul class="pl-dropdown-menu" style="top:23px">
+						<li class="pl-button-mode" data-mode="mdm"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>MDM 下载</span></li>
 						<li class="pl-button-mode" data-mode="api"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-downward"/></svg><span>API 下载</span></li>
 						<li class="pl-button-mode" data-mode="curl"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-plug"/></svg><span>cURL 下载</span></li>
 						<li class="pl-button-mode" data-mode="aria2"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>Aria2 下载</span></li>
@@ -9226,6 +9579,7 @@ button.downloadSubtitle:disabled {
 					<svg class="icon" aria-hidden="true" style="color: rgb(255, 255, 255);"><use xlink:href="#general_download_16_1"></use></svg>
 					<span>下载助手</span>
 					<ul class="pl-dropdown-menu" style="top:19px">
+						<li class="pl-button-mode" data-mode="mdm"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>MDM 下载</span></li>
 						<li class="pl-button-mode" data-mode="api"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-downward"/></svg><span>API 下载</span></li>
 						<li class="pl-button-mode" data-mode="curl"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-plug"/></svg><span>cURL 下载</span></li>
 						<li class="pl-button-mode" data-mode="aria2"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>Aria2 下载</span></li>
@@ -9282,6 +9636,427 @@ button.downloadSubtitle:disabled {
 		},
 	};
 
+	/**
+	 * 115 网盘
+	 * @description 直链编解码与选区读取方案移植自 xndeye/115-minus (MIT)，参考 kkHAIKE/fake115
+	 */
+	const $pan115 = {
+		codec: {
+			KEY_TABLE: [
+				240, 229, 105, 174, 191, 220, 191, 138, 26, 69, 232, 190, 125, 166, 115, 184, 222, 143, 231, 196,
+				69, 218, 134, 196, 155, 100, 139, 20, 106, 180, 241, 170, 56, 1, 53, 158, 38, 105, 44, 134, 0,
+				107, 79, 165, 54, 52, 98, 166, 42, 150, 104, 24, 242, 74, 253, 189, 107, 151, 143, 77, 143, 137,
+				19, 183, 108, 142, 147, 237, 14, 13, 72, 62, 215, 47, 136, 216, 254, 254, 126, 134, 80, 149, 79,
+				209, 235, 131, 38, 52, 219, 102, 123, 156, 126, 157, 122, 129, 50, 234, 182, 51, 222, 58, 169, 89,
+				52, 102, 59, 170, 186, 129, 96, 72, 185, 213, 129, 156, 248, 108, 132, 119, 255, 84, 120, 38, 95,
+				190, 232, 30, 54, 159, 52, 128, 92, 69, 44, 155, 118, 213, 27, 143, 204, 195, 184, 245,
+			],
+			LONG_KEY: [120, 6, 173, 76, 51, 134, 93, 24, 76, 1, 63, 70],
+			RSA_MODULUS: BigInt("0x8686980c0f5a24c4b9d43020cd2c22703ff3f450756529058b1cf88f09b8602136477198a6e2683149659bd122c33592fdb5ad47944ad1ea4d36c6b172aad6338c3bb6ac6227502d010993ac967d1aef00f0c8e038de2e4d3bc2ec368af2e9f10a6f1eda4f7262f136420c07c331b871bf139f74f3010e3c4fe57df3afb71683"),
+			RSA_EXPONENT: 0x10001n,
+			stringToBytes(value) {
+				return Array.from(value, (character) => character.charCodeAt(0));
+			},
+			bytesToString(bytes) {
+				let result = "";
+				for (let i = 0; i < bytes.length; i += 1) {
+					result += String.fromCharCode(bytes[i]);
+				}
+				return result;
+			},
+			xor(source, key) {
+				const offset = source.length % 4;
+				return source.map((value, index) => {
+					const keyIndex = index < offset ? index : index - offset;
+					const keyValue = key[keyIndex % key.length];
+					if (keyValue === undefined) {
+						throw new Error("115 下载编码密钥为空");
+					}
+					return value ^ keyValue;
+				});
+			},
+			deriveKey(length, key) {
+				return Array.from({ length }, (_, index) => {
+					const value = key[index];
+					const left = this.KEY_TABLE[length * index];
+					const right = this.KEY_TABLE[length * (length - 1 - index)];
+					if (value === undefined || left === undefined || right === undefined) {
+						throw new Error("115 下载编码密钥长度无效");
+					}
+					return ((value + left) & 0xff) ^ right;
+				});
+			},
+			symmetricEncode(source, key) {
+				const first = this.xor(source, this.deriveKey(4, key));
+				return this.xor(first.reverse(), this.LONG_KEY);
+			},
+			symmetricDecode(source, key, salt) {
+				const first = this.xor(source, this.deriveKey(12, salt));
+				return this.xor(first.reverse(), this.deriveKey(4, key));
+			},
+			bytesToHex(bytes) {
+				return bytes.map((value) => value.toString(16).padStart(2, "0")).join("");
+			},
+			hexToString(hex) {
+				const bytes = Array.from({ length: hex.length / 2 }, (_, index) =>
+					Number.parseInt(hex.slice(index * 2, index * 2 + 2), 16)
+				);
+				return this.bytesToString(bytes);
+			},
+			modularPower(baseValue, exponentValue, modulus) {
+				let b = baseValue % modulus;
+				let e = exponentValue;
+				let result = 1n;
+				while (e > 0n) {
+					if (e % 2n === 1n) {
+						result = (result * b) % modulus;
+					}
+					e >>= 1n;
+					b = (b * b) % modulus;
+				}
+				return result;
+			},
+			pad(text) {
+				const size = 128;
+				if (text.length + 11 > size) {
+					throw new Error("115 下载编码块长度超限");
+				}
+				const bytes = new Array(size).fill(0xff);
+				bytes[0] = 0;
+				bytes[1] = 2;
+				const separator = size - text.length - 1;
+				bytes[separator] = 0;
+				for (let index = 0; index < text.length; index += 1) {
+					bytes[separator + 1 + index] = text.charCodeAt(index);
+				}
+				return BigInt(`0x${this.bytesToHex(bytes)}`);
+			},
+			unpad(value) {
+				const hex = value.toString(16).padStart(256, "0");
+				const decoded = this.hexToString(hex);
+				const separator = decoded.indexOf("\0", 2);
+				if (separator < 0) {
+					throw new Error("115 下载响应缺少 RSA 分隔符");
+				}
+				return decoded.slice(separator + 1);
+			},
+			rsaEncode(source) {
+				const blockSize = 117;
+				let encrypted = "";
+				for (let offset = 0; offset < source.length; offset += blockSize) {
+					const block = this.bytesToString(source.slice(offset, offset + blockSize));
+					encrypted += this.modularPower(this.pad(block), this.RSA_EXPONENT, this.RSA_MODULUS)
+						.toString(16)
+						.padStart(256, "0");
+				}
+				return btoa(this.hexToString(encrypted));
+			},
+			rsaDecode(source) {
+				const blockSize = 128;
+				let decoded = "";
+				for (let offset = 0; offset < source.length; offset += blockSize) {
+					const block = source.slice(offset, offset + blockSize);
+					decoded += this.unpad(this.modularPower(BigInt(`0x${this.bytesToHex(block)}`), this.RSA_EXPONENT, this.RSA_MODULUS));
+				}
+				return this.stringToBytes(decoded);
+			},
+			encodeDownloadRequest(pickCode, timestamp) {
+				const key = this.stringToBytes(md5(`!@###@#${timestamp}DFDR@#@#`).toString());
+				const payload = this.stringToBytes(JSON.stringify({ pickcode: pickCode }));
+				const encoded = key.slice(0, 16).concat(this.symmetricEncode(payload, key));
+				return {
+					data: this.rsaEncode(encoded),
+					key,
+				};
+			},
+			decodeDownloadResponse(source, key) {
+				const bytes = this.stringToBytes(atob(source));
+				if (bytes.length === 0 || bytes.length % 128 !== 0) {
+					throw new Error("RSA 响应块长度无效");
+				}
+				const decoded = this.rsaDecode(bytes);
+				if (decoded.length < 16) {
+					throw new Error("响应缺少编码密钥");
+				}
+				const payload = this.symmetricDecode(decoded.slice(16), key, decoded.slice(0, 16));
+				return new window.TextDecoder("utf-8", { fatal: true }).decode(Uint8Array.from(payload));
+			},
+		},
+		readStorageEntry(value) {
+			if (typeof value !== "object" || value === null || Array.isArray(value)) {
+				throw new Error("读取文件信息失败：文件条目不是对象");
+			}
+			const isDirectory = value.type === "folder" || value.file_type === "folder" || !value.fid;
+			const rawId = isDirectory ? value.cid : value.fid;
+			let id = "";
+			if (typeof rawId === "string" && /^\d+$/.test(rawId)) id = rawId;
+			else if (typeof rawId === "number" && Number.isSafeInteger(rawId) && rawId >= 0) id = String(rawId);
+			else throw new Error("读取文件信息失败：ID 无效");
+			const name = value.n ?? value.name;
+			if (typeof name !== "string" || !name) {
+				throw new Error("读取文件信息失败：文件名为空");
+			}
+			if (isDirectory) {
+				return { id, name, isDirectory: true };
+			}
+			const pickCode = value.pc;
+			if (typeof pickCode !== "string" || !pickCode) {
+				throw new Error("读取文件信息失败：缺少 pickCode");
+			}
+			const rawSize = value.s ?? value.size ?? 0;
+			const size = typeof rawSize === "string" && rawSize.trim() !== "" ? Number(rawSize) : rawSize;
+			if (typeof size !== "number" || !Number.isSafeInteger(size) || size < 0) {
+				throw new Error("读取文件信息失败：文件大小无效");
+			}
+			return { id, name, isDirectory: false, pickCode, size };
+		},
+		findPageFileProps(element) {
+			const target = element?.wrappedJSObject || element;
+			const isFiber = (v) => typeof v === "object" && v !== null && "return" in v;
+			const key = Object.keys(target).find((item) => item.startsWith("__reactFiber$"));
+			if (!key) return null;
+			const value = target[key];
+			if (!isFiber(value)) return null;
+			const props = target[key.replace("__reactFiber$", "__reactProps$")];
+			let fiber = props && value.alternate?.memoizedProps === props ? value.alternate : value;
+			while (fiber && !fiber.memoizedProps?.file) {
+				fiber = fiber.return;
+			}
+			return fiber?.memoizedProps ?? null;
+		},
+		getSelectedList() {
+			const checkboxes = document.querySelectorAll(`.file-list-wrap .checkbox-area input[type="checkbox"]:checked`);
+			return Array.from(checkboxes, (checkbox) => {
+				const props = this.findPageFileProps(checkbox);
+				if (!props) {
+					throw new Error("提示：<br/>115 页面组件结构已变化，无法获取文件信息");
+				}
+				return this.readStorageEntry(props.file);
+			});
+		},
+		async listFolder(directoryId) {
+			const entries = [];
+			let count = 0;
+			do {
+				const url = `${config.$pan115.api.listFolder}?aid=1&cid=${encodeURIComponent(directoryId)}&show_dir=1&offset=${entries.length}&limit=1000&format=json`;
+				let json = await base.get(url, {}, "json", false);
+				if (typeof json === "string") {
+					try { json = JSON.parse(json); } catch { }
+				}
+				if (!json || typeof json !== "object" || json.state !== true) {
+					throw new Error(json?.msg || json?.error || "115 读取目录失败");
+				}
+				const pathList = Array.isArray(json.path) ? json.path : [];
+				const folder = pathList.at(-1);
+				const actualId = folder === undefined ? "0" : String(folder?.cid ?? "");
+				if (actualId !== String(directoryId)) {
+					throw new Error("115 返回目录与所选目录不一致");
+				}
+				count = Number(json.count ?? 0);
+				const page = Array.isArray(json.data) ? json.data : [];
+				if (page.length === 0 && entries.length < count) {
+					throw new Error("115 目录分页提前结束");
+				}
+				for (const item of page) {
+					entries.push(this.readStorageEntry(item));
+				}
+			} while (entries.length < count);
+			return entries;
+		},
+		async collectFiles(selected) {
+			const files = new Map();
+			const directories = [];
+			const seen = new Set();
+			const collect = (entry) => {
+				if (!entry.isDirectory) {
+					files.set(entry.pickCode, entry);
+				} else if (!seen.has(entry.id)) {
+					seen.add(entry.id);
+					directories.push(entry);
+				}
+			};
+			selected.forEach(collect);
+			for (let i = 0; i < directories.length; i += 1) {
+				const dir = directories[i];
+				$doc.find(".loading-popup .swal2-html-container").html(`<div>正在扫描文件夹 (${i + 1} / ${directories.length})：${dir.name}</div>`);
+				const entries = await this.listFolder(dir.id);
+				entries.forEach(collect);
+			}
+			return [...files.values()];
+		},
+		async getFileUrl(item, userAgent) {
+			const timestamp = Math.floor(Date.now() / 1000);
+			const encoded = this.codec.encodeDownloadRequest(item.pickCode, timestamp);
+			let json = await base.post(
+				`${config.$pan115.api.getLink}?t=${timestamp}`,
+				`data=${encodeURIComponent(encoded.data)}`,
+				{
+					"Content-Type": "application/x-www-form-urlencoded",
+					"User-Agent": userAgent,
+				},
+				"json",
+				false
+			);
+			if (typeof json === "string") {
+				try { json = JSON.parse(json); } catch { }
+			}
+			if (!json || typeof json !== "object" || json.state !== true) {
+				throw new Error(json?.msg || json?.error || "115 返回失败状态");
+			}
+			if (typeof json.data !== "string" || !json.data) {
+				throw new Error("115 下载响应缺少加密数据");
+			}
+			const decoded = JSON.parse(this.codec.decodeDownloadResponse(json.data, encoded.key));
+			if (typeof decoded !== "object" || decoded === null) {
+				throw new Error("115 解密后的下载响应无效");
+			}
+			const file = Object.values(decoded)[0];
+			if (!file || typeof file !== "object" || file.pick_code !== item.pickCode) {
+				throw new Error("115 响应文件与请求不一致");
+			}
+			const rawUrl = file?.url?.url;
+			if (typeof rawUrl !== "string" || !rawUrl) {
+				throw new Error("115 下载响应缺少下载地址");
+			}
+			const url = new URL(rawUrl);
+			if ((url.protocol !== "http:" && url.protocol !== "https:") || url.username || url.password) {
+				throw new Error("下载地址必须是无内嵌凭据的 HTTP 或 HTTPS 链接");
+			}
+			return { name: file.file_name || item.name, url: url.href };
+		},
+		async getLink() {
+			if (temp.page !== "home") throw new Error("提示：<br/>请在新版 115 网盘文件页面（/storage/）中使用~");
+			const selected = this.getSelectedList();
+			if (selected.length === 0) throw new Error("提示：<br/>请先勾选要下载的文件或文件夹哦~");
+			$doc.find(".loading-popup .loading-title").html(`地址获取中`);
+			const files = await this.collectFiles(selected);
+			if (files.length === 0) throw new Error("提示：<br/>所选文件夹内没有可下载的文件~");
+			const ua = navigator.userAgent;
+			for (let i = 0; i < files.length; i += 1) {
+				const file = files[i];
+				$doc.find(".loading-popup .swal2-html-container").html(`<div>已获取 ${i + 1} / ${files.length} 个地址~</div>`);
+				try {
+					const res = await this.getFileUrl(file, ua);
+					file.name = res.name;
+					file.downloadUrl = res.url;
+				} catch (e) {
+					const msg = e instanceof Error ? e.message : String(e || "刷新后再试试吧~");
+					file.downloadUrl = `获取下载地址失败，${msg}`;
+				}
+				if (i < files.length - 1) await base.sleep(200);
+			}
+			temp.files = [files, {
+				get: {
+					dir: () => false,
+					name: v => v.name,
+					size: v => v.size,
+					link: v => v.downloadUrl,
+				},
+				headers: {
+					"User-Agent": ua
+				},
+				convert: {},
+				dom: {
+					tooltip: config.$pan115.dom,
+					download: {
+						error: (error) => {
+							if (!error?.status) return ` 服务器未返回状态，若是下载一段时间后中断，可能是服务器返回文件长度不匹配，请重试；若是直接中断，请检查您的网络、脚本管理器扩展或浏览器~`;
+							if (error?.status == 403) return ` 服务器说：链接已过期，关闭窗口重新获取试试吧~`;
+							if (error?.status == 204 || error?.statusText === "IDM") return ` 服务说：链接已被 IDM 捕获~`;
+						}
+					}
+				}
+			}];
+			base.showMainDialog(config.base.dom.method[temp.mode].title, download.generateDOM(), config.base.dom.method[temp.mode].footer);
+		},
+		createButton(extraClass = "") {
+			const cls = extraClass ? `pan115-button ${extraClass} pl-button` : "pan115-button pl-button";
+			return $(`<button type="button" class="${cls}">
+				<svg class="pl-icon"><use xlink:href="#pl-icon-fa-downward"/></svg><span>下载助手</span>
+				<ul class="pl-dropdown-menu">
+					<li class="pl-button-mode" data-mode="mdm"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>MDM 下载</span></li>
+					<li class="pl-button-mode" data-mode="api"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-downward"/></svg><span>API 下载</span></li>
+					<li class="pl-button-mode" data-mode="curl"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-plug"/></svg><span>cURL 下载</span></li>
+					<li class="pl-button-mode" data-mode="aria2"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>Aria2 下载</span></li>
+					<li class="pl-button-mode" data-mode="bitcomet"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>彗星下载</span></li>
+					<li class="pl-button-mode" data-mode="abdm"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-cloud-arrow-down"/></svg><span>ABDM 下载</span></li>
+					<li class="pl-button-mode listener-open-setting"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-gear"/></svg><span>助手设置</span></li>
+					<li class="pl-button-mode listener-open-beautify"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-palette"/></svg><span>助手美化</span></li>
+					<li class="pl-button-mode listener-open-updatelog"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-newspaper"/></svg><span>更新日志</span></li>
+				</ul>
+			</button>`);
+		},
+		createInitButton(extraClass = "") {
+			const cls = extraClass ? `pan115-button ${extraClass} pl-button-init` : "pan115-button pl-button-init";
+			const $button = $(`<button type="button" class="${cls}">
+				<svg class="pl-icon"><use xlink:href="#pl-icon-fa-downward"/></svg><span>点我点亮</span>
+			</button>`);
+			$button.click(base.showInitDialog);
+			return $button;
+		},
+		addButton() {
+			base.waitForKeyElements(config.$pan115.mount.home, (element) => {
+				temp.page = temp.main.detectPage();
+				if (element.find(".pl-button").length > 0 || temp.page !== "home") return;
+				element.css("overflow", "visible");
+				element.closest("[data-netdisk-toolbar]").css("overflow", "visible");
+				element.append(this.createButton());
+			});
+			base.waitForKeyElements(config.$pan115.mount.selection, (element) => {
+				temp.page = temp.main.detectPage();
+				if (temp.page !== "home") return;
+				const overlay = element[0];
+				if (!overlay || overlay.closest(".file-list-wrap, .file-list-item")) return;
+				if (!document.querySelector('.file-list-wrap .checkbox-area input[type="checkbox"]:checked')) return;
+				if (!overlay.closest(".sticky")?.querySelector(".file-list-wrap")) return;
+				const dlBtn = Array.from(overlay.querySelectorAll("button")).find((b) => b.textContent.trim() === "下载");
+				const container = dlBtn?.parentElement;
+				const toolbar = container?.parentElement;
+				if (!container || !toolbar || $(overlay).find(".pl-button").length > 0) return;
+				if (toolbar.parentElement) toolbar.parentElement.style.overflow = "visible";
+				overlay.style.overflow = "visible";
+				if (overlay.classList.contains("z-10")) overlay.classList.replace("z-10", "z-50");
+				overlay.style.zIndex = "50";
+				$(toolbar).before(this.createButton("pan115-selection"));
+			});
+		},
+		addInitButton() {
+			base.waitForKeyElements(config.$pan115.mount.home, (element) => {
+				temp.page = temp.main.detectPage();
+				if (element.find(".pl-button-init").length > 0 || temp.page !== "home") return;
+				element.append(this.createInitButton());
+			});
+			base.waitForKeyElements(config.$pan115.mount.selection, (element) => {
+				temp.page = temp.main.detectPage();
+				if (temp.page !== "home") return;
+				const overlay = element[0];
+				if (!overlay || overlay.closest(".file-list-wrap, .file-list-item")) return;
+				if (!document.querySelector('.file-list-wrap .checkbox-area input[type="checkbox"]:checked')) return;
+				if (!overlay.closest(".sticky")?.querySelector(".file-list-wrap")) return;
+				const dlBtn = Array.from(overlay.querySelectorAll("button")).find((b) => b.textContent.trim() === "下载");
+				const container = dlBtn?.parentElement;
+				const toolbar = container?.parentElement;
+				if (!container || !toolbar || $(overlay).find(".pl-button-init").length > 0) return;
+				if (toolbar.parentElement) toolbar.parentElement.style.overflow = "visible";
+				overlay.style.overflow = "visible";
+				if (overlay.classList.contains("z-10")) overlay.classList.replace("z-10", "z-50");
+				overlay.style.zIndex = "50";
+				$(toolbar).before(this.createInitButton("pan115-selection"));
+			});
+		},
+		detectPage() {
+			return /^\/storage(?:\/|$)/.test(location.pathname) ? "home" : "";
+		},
+		async initPanLinker() {
+			base.registerMenuCommand();
+			if (config.base.num === base.getValue("setting_init").code || config.base.license === base.getValue("setting_init").license) {
+				this.addButton();
+			} else {
+				this.addInitButton();
+			}
+		},
+	};
+
 	// 主代码
 	const main = {
 		async init() {
@@ -9315,6 +10090,7 @@ button.downloadSubtitle:disabled {
 			else if (/pan.quark.cn/.test(location.host)) temp.main = $quark;
 			else if (/drive.uc.cn/.test(location.host)) temp.main = $uc;
 			else if (/(www|login|yun|user|share).(123(pan|684|865|952|912).com|123pan.cn)$/.test(location.host)) temp.main = $123pan;
+			else if (/^115\.com$/.test(location.host)) temp.main = $pan115;
 
 			// 智能默认设置
 			base.initDefaultConfig();
@@ -9401,7 +10177,9 @@ button.downloadSubtitle:disabled {
 	};
 
 	base.console = Object.fromEntries(Object.entries(console).filter(([, value]) => typeof value === "function").map(([key, value]) => [key, value.bind(console)]));
-	unsafeWindow.console.clear = new Function(base.decodeBase("Y29uc29sZS5sb2coIiVj5bey5riF6Zmk5o6n5Yi25Y+wIiwgImNvbG9yOmdyYXk7Zm9udC1zdHlsZTppdGFsaWMiKTs="));
+	try {
+		unsafeWindow.console.clear = () => { console.log("%c已清除控制台", "color:gray;font-style:italic"); };
+	} catch { }
 	main.init();
 
 	// 这是啥？我不到啊
