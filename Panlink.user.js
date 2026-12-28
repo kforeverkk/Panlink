@@ -1,20 +1,22 @@
 // ==UserScript==
-// @name              LinkSwift
-// @namespace         github.com/hmjz100
-// @version           1.1.4-mdm.2
-// @author            Hmjz100、油小猴
+// @name              Panlink
+// @namespace         https://github.com/kforeverkk/Panlink
+// @version           1.0.0
+// @author            kforeverkk, Hmjz100, 油小猴, xndeye
 // @icon              data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBkPSJNMTAzLjYgMTA3LjRjMy41LTIuMiA4LjktNi4xIDEzLjgtMTIuNXM3LjMtMTIuNSA4LjUtMTYuNWMuNS0xLjcgMi4yLTcuNSAyLjItMTQuNyAwLTEwLjEtMy4zLTI1LjEtMTUuNC0zNi44LTE0LjUtMTQtMzIuMS0xNC4zLTM1LjctMTQuMy04IDAtMTUuNyAxLjktMjIuNiA1LjJDNDQgMjMgMzUuNyAzMS40IDMwLjggNDEuN2MtMS4zIDIuOC00IDQuNy03LjEgNS00IC4zLTcuNSA0LjQtOC45IDkuNi0uNSAxLjktMS42IDMuNS0zLjEgNC43QzQuNCA2Ni44IDAgNzUuNyAwIDg1YzAgNi44IDIuMyAxMy4xIDYuMSAxOC4yIDUuNSA3LjQgMTQuMiAxMi4yIDI0IDEyLjJoNDcuMWM0LjQgMCAxMS0uNSAxOC4zLTMuNSAzLjItMS40IDUuOS0zIDguMS00LjV6IiBmaWxsPSIjQTA5OUYwIi8+PHBhdGggZD0iTTExOS44IDY0LjNjLjEtMTcuMS0xMC40LTI4LTEyLjUtMzAuMUM5NSAyMi4xIDc5LjkgMjEuOCA3Ni45IDIxLjhjLTE3LjYgMC0zMy4zIDEwLjUtMzkuOSAyNi43LS42IDEuMy0xLjggMi4zLTMuNCAyLjNoLS40Yy01LjggMC0xMC42IDQuOC0xMC42IDEwLjd2LjVjMCAxLjQtLjggMi42LTEuOSAzLjNDMTMuNCA2OSA4LjggNzYuOCA4LjggODVjMCAxMi4yIDkuOSAyMi4zIDIyLjIgMjIuM2g0NS4yYzMuNi0uMSAxNy42LS45IDI5LjYtMTIgMi45LTIuOCAxMy45LTEzLjcgMTQtMzF6IiBmaWxsPSIjNTc0QUI4Ii8+PHBhdGggZD0iTTExMC44IDU3LjRsLjIgMy4zYzAgMS4zLTEuMSAyLjQtMi4zIDIuNC0xLjMgMC0yLjMtMS4xLTIuMy0yLjRsLS4xLTIuOHYtLjNjMC0xLjIuOS0yLjIgMi4xLTIuM2guM2MuNyAwIDEuMy4zIDEuNy43LS4yLjEuMy41LjQgMS40em0tMy4zLTEwLjNjMCAxLjItMSAyLjMtMi4yIDIuM2gtLjFjLS44IDAtMS42LS41LTItMS4yLTQuNi04LjMtMTMuMy0xMy41LTIyLjgtMTMuNS0xLjIgMC0yLjMtMS0yLjMtMi4ydi0uMWMwLTEuMiAxLTIuMyAyLjItMi4zaC4xYTMwLjM3IDMwLjM3IDAgMCAxIDE1LjggNC40YzQuNiAyLjggOC40IDYuOCAxMS4xIDExLjUuMS4zLjIuNy4yIDEuMXpNODguMyA3My44TDczLjUgOTMuMmMtMS41IDEuOS0zLjUgMy4xLTUuNyAzLjVoLS4yYy0uNC4xLS44LjEtMS4yLjEtLjYgMC0xLjEtLjEtMS42LS4yLTIuMi0uNC00LjItMS43LTUuNi0zLjVMNDQuMyA3My45Yy0yLTIuNi0yLjUtNS40LTEuNC03LjcuMS0uMS4xLS4yLjItLjIgMS4yLTIgMy41LTMuMiA2LjQtMy4yaDYuNnYtNS43YzAtNi44IDQuNy0xMiAxMC45LTEyIDQuOCAwIDguNSAyLjYgMTAuMyA3LjIuNSAxLjMtLjIgMi43LTEuNSAzLjJzLTIuOC0uMS0zLjMtMS40Yy0xLjEtMi43LTIuOS00LTUuNS00LTMuNSAwLTYgMy02IDd2OC4xYzAgLjUtLjIgMS0uNiAxLjQtLjYuNy0xLjcgMS4xLTIuNiAxLjFoLTguNGMtMS4zIDAtMiAuNC0yLjEuNy0uMi40IDAgMS4zLjkgMi40TDYzLjEgOTBjLjkgMS4yIDIuMSAxLjggMy4zIDEuOHMyLjMtLjYgMy4xLTEuN2wxNC44LTE5LjNjLjktMS4xIDEuMS0yIC45LTIuNC0uMi0uMy0uOS0uNy0yLjEtLjdoLTcuNmMtLjkgMC0xLjctLjUtMi4xLTEuMi0uMy0uNC0uNC0uOC0uNC0xLjMgMC0xLjQgMS4xLTIuNSAyLjUtMi41aDcuNmMzLjEgMCA1LjUgMS4zIDYuNiAzLjVsLjMuN2MuNyAyLjEuMSA0LjYtMS43IDYuOXoiIGZpbGw9IiNmZmYiLz48L3N2Zz4=
-// @description       (｡>ᴗ•)✧《也许同类型中最好用？》系列 - 一个基于 JavaScript 的网盘文件下载地址获取工具✨，基于【网盘直链下载助手】修改 | 支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 光鸭云盘 / 夸克网盘 / UC网盘 / 123云盘 九大网盘 | 开源・自用・去广 | 改界面・添功能・修Bug | 既超越原版，亦是同类中最好用版本！👋
-// @description:zh-CN (｡>ᴗ•)✧《也许同类型中最好用？》系列 - 一个基于 JavaScript 的网盘文件下载地址获取工具✨，基于【网盘直链下载助手】修改 | 支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 光鸭云盘 / 夸克网盘 / UC网盘 / 123云盘 九大网盘 | 开源・自用・去广 | 改界面・添功能・修Bug | 既超越原版，亦是同类中最好用版本！👋
-// @description:zh-TW (｡>ᴗ•)✧《也許同類型中最好用？》系列 - 一個基於 JavaScript 的網盤檔案下載地址獲取工具✨，基於【網盤直鏈下載助手】改編 | 支援 百度網盤 / 阿里雲盤 / 中國移動雲盤 / 天翼雲盤 / 迅雷雲盤 / 光鴨雲盤 / 夸克網盤 / UC網盤 / 123雲盤 九大平台 | 開源・自用・除廣 | 改介面・擴功能・修Bug | 既超越原版，亦是同類中最好用版本！👋
-// @description:zh-HK (｡>ᴗ•)✧《也許同類型中最好用？》系列 - 一個基於 JavaScript 的網盤檔案下載地址獲取工具✨，基於【網盤直鏈下載助手】改編 | 支援 百度網盤 / 阿里雲盤 / 中國移動雲盤 / 天翼雲盤 / 迅雷雲盤 / 光鴨雲盤 / 夸克網盤 / UC網盤 / 123雲盤 九大平台 | 開源・自用・除廣 | 改介面・擴功能・修Bug | 既超越原版，亦是同類中最好用版本！👋
-// @copyright         © 2022 hmjz100
+// @description       一个基于 JavaScript 的网盘文件直链下载工具（基于 LinkSwift 与 115-minus 修改）| 支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 光鸭云盘 / 夸克网盘 / UC网盘 / 123云盘 / 115网盘 十大网盘 | 支持 MDM / Aria2 / IDM / 比特彗星 / ABDM 推送下载
+// @description:zh-CN 一个基于 JavaScript 的网盘文件直链下载工具（基于 LinkSwift 与 115-minus 修改）| 支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 光鸭云盘 / 夸克网盘 / UC网盘 / 123云盘 / 115网盘 十大网盘 | 支持 MDM / Aria2 / IDM / 比特彗星 / ABDM 推送下载
+// @description:zh-TW 一個基於 JavaScript 的網盤檔案直鏈下載工具（基於 LinkSwift 與 115-minus 修改）| 支援 百度網盤 / 阿里雲盤 / 中國移動雲盤 / 天翼雲盤 / 迅雷雲盤 / 光鴨雲盤 / 夸克網盤 / UC網盤 / 123雲盤 / 115網盤 十大網盤 | 支援 MDM / Aria2 / IDM / 比特彗星 / ABDM 推送下載
+// @description:zh-HK 一個基於 JavaScript 的網盤檔案直鏈下載工具（基於 LinkSwift 與 115-minus 修改）| 支援 百度網盤 / 阿里雲盤 / 中國移動雲盤 / 天翼雲盤 / 迅雷雲盤 / 光鴨雲盤 / 夸克網盤 / UC網盤 / 123雲盤 / 115網盤 十大網盤 | 支援 MDM / Aria2 / IDM / 比特彗星 / ABDM 推送下載
+// @copyright         © 2026 kforeverkk; Based on LinkSwift © 2022 hmjz100 & 115-minus © xndeye
 // @license           AGPL-3.0-or-later
-// @source            https://github.com/hmjz100/LinkSwift/
-// @website           https://github.com/hmjz100/LinkSwift/
-// @homepageURL       https://github.com/hmjz100/LinkSwift/
-// @homepage          https://github.com/hmjz100/LinkSwift/
-// @supportURL        https://github.com/hmjz100/LinkSwift/issues
+// @source            https://github.com/kforeverkk/Panlink
+// @website           https://github.com/kforeverkk/Panlink
+// @homepageURL       https://github.com/kforeverkk/Panlink
+// @homepage          https://github.com/kforeverkk/Panlink
+// @supportURL        https://github.com/kforeverkk/Panlink/issues
+// @downloadURL       https://raw.githubusercontent.com/kforeverkk/Panlink/dev/Panlink.user.js
+// @updateURL         https://raw.githubusercontent.com/kforeverkk/Panlink/dev/Panlink.user.js
 // @require           https://unpkg.com/jquery@3.6.0/dist/jquery.min.js
 // @require           https://unpkg.com/sweetalert2@11.4.8/dist/sweetalert2.min.js
 // @resource SwalLigt https://unpkg.com/sweetalert2@11.4.8/dist/sweetalert2.min.css
@@ -109,30 +111,32 @@
 // ==/UserScript==
 
 /**
- * @name LinkSwift
- * @template （改）网盘直链下载助手
- * @author 油小猴
+ * @name Panlink
+ * @template Panlink
+ * @author kforeverkk
  * @author hmjz100
- * @namespace github.com/hmjz100
- * @description  一个基于 JavaScript 盘的文件下载地址获取工具  支持 百度网盘/阿里云盘/中国移动云盘/天翼云盘/迅雷云盘/夸克网盘/UC网盘/123云盘 九大网盘  代码改自 “网盘直链下载助手”，作者油小猴
- * @version 1.1.4
+ * @author 油小猴
+ * @author xndeye
+ * @namespace https://github.com/kforeverkk/Panlink
+ * @description 一个基于 JavaScript 的网盘文件直链下载工具 | 支持 百度网盘/阿里云盘/中国移动云盘/天翼云盘/迅雷云盘/光鸭云盘/夸克网盘/UC网盘/123云盘/115网盘 十大网盘 | 支持 MDM/Aria2/IDM/比特彗星/ABDM 推送下载 | 基于 hmjz100/LinkSwift（AGPL-3.0）与 xndeye/115-minus（MIT）修改
+ * @version 1.0.0
  * @license AGPL-3.0-or-later
- * @see {@link https://github.com/hmjz100/LinkSwift/ Github 仓库}
+ * @see {@link https://github.com/kforeverkk/Panlink Github 仓库}
  */
-(function linkSwift($) {
+(function panlink($) {
 	// 严格模式，确保代码安全执行，不越界
 	"use strict";
 	// unsafeWindow 检测，适用于 Via 这类无 unsafeWindow 的浏览器
 	if (typeof (unsafeWindow) === "undefined") window.unsafeWindow = window;
 	// 重复执行检测，适用于部分浏览器；出自 “Via 轻插件”，作者谷花泰
-	const key = encodeURIComponent("LinkSwift:主代码"); if (window[key]) return; window[key] = true;
+	const key = encodeURIComponent("Panlink:主代码"); if (window[key]) return; window[key] = true;
 
 	// 全局参数
-	const mount = idontknow("LinkSwift");
+	const mount = idontknow("Panlink");
 	const info = {
 		author: GM_info.script?.author,
 		name: GM_info.script?.name,
-		version: (GM_info.script?.version || "1.1.4"),
+		version: (GM_info.script?.version || "1.0.0"),
 		icon: (GM_info.script?.icon || "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImdvbGRHcmFkaWVudCIgeDE9IjAlIiB5MT0iMCUiIHgyPSIwJSIgeTI9IjEwMCUiPjxzdG9wIG9mZnNldD0iMCUiIHN0eWxlPSJzdG9wLWNvbG9yOiNGRkY1OUQ7c3RvcC1vcGFjaXR5OjEiLz48c3RvcCBvZmZzZXQ9IjUwJSIgc3R5bGU9InN0b3AtY29sb3I6I0ZGRDcwMDtzdG9wLW9wYWNpdHk6MSIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3R5bGU9InN0b3AtY29sb3I6I0ZCQzAyRDtzdG9wLW9wYWNpdHk6MSIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYuNCwgLTIpIHNjYWxlKDAuOSkiPjxwYXRoIGQ9Ik0xMDMuNiAxMDcuNGMzLjUtMi4yIDguOS02LjEgMTMuOC0xMi41czcuMy0xMi41IDguNS0xNi41Yy41LTEuNyAyLjItNy41IDIuMi0xNC43IDAtMTAuMS0zLjMtMjUuMS0xNS40LTM2LjgtMTQuNS0xNC0zMi4xLTE0LjMtMzUuNy0xNC4zLTggMC0xNS43IDEuOS0yMi42IDUuMkM0NCAyMyAzNS43IDMxLjQgMzAuOCA0MS43Yy0xLjMgMi44LTQgNC43LTcuMSA1LTQgLjMtNy41IDQuNC04LjkgOS42LS41IDEuOS0xLjYgMy41LTMuMSA0LjdDNC40IDY2LjggMCA3NS43IDAgODVjMCA2LjggMi4zIDEzLjEgNi4xIDE4LjIgNS41IDcuNCAxNC4yIDEyLjIgMjQgMTIuMmg0Ny4xYzQuNCAwIDExLS41IDE4LjMtMy41IDMuMi0xLjQgNS45LTMgOC4xLTQuNXoiIGZpbGw9IiNBMDk5RjAiLz48cGF0aCBkPSJNMTE5LjggNjQuM2MuMS0xNy4xLTEwLjQtMjgtMTIuNS0zMC4xQzk1IDIyLjEgNzkuOSAyMS44IDc2LjkgMjEuOGMtMTcuNiAwLTMzLjMgMTAuNS0zOS45IDI2LjctLjYgMS4zLTEuOCAyLjMtMy40IDIuM2gtLjRjLTUuOCAwLTEwLjYgNC44LTEwLjYgMTAuN3YuNWMwIDEuNC0uOCAyLjYtMS45IDMuM0MxMy40IDY5IDguOCA3Ni44IDguOCA4NWMwIDEyLjIgOS45IDIyLjMgMjIuMiAyMi4zaDQ1LjJjMy42LS4xIDE3LjYtLjkgMjkuNi0xMiAyLjktMi44IDEzLjktMTMuNyAxNC0zMXoiIGZpbGw9IiM1NzRBQjgiLz48cGF0aCBkPSJNMTEwLjggNTcuNGwuMiAzLjNjMCAxLjMtMS4xIDIuNC0yLjMgMi40LTEuMyAwLTIuMy0xLjEtMi4zLTIuNGwtLjEtMi44di0uM2MwLTEuMi45LTIuMiAyLjEtMi4zaC4zYy43IDAgMS4zLjMgMS43LjctLjIuMS4zLjUuNCAxLjR6bS0zLjMtMTAuM2MwIDEuMi0xIDIuMy0yLjIgMi4zaC0uMWMtLjggMC0xLjYtLjUtMi0xLjItNC42LTguMy0xMy4zLTEzLjUtMjIuOC0xMy41LTEuMiAwLTIuMy0xLTIuMy0yLjJ2LS4xYzAtMS4yIDEtMi4zIDIuMi0yLjNoLjFhMzAuMzcgMzAuMzcgMCAwIDEgMTUuOCA0LjRjNC42IDIuOCA4LjQgNi44IDExLjEgMTEuNS4xLjMuMi43LjIgMS4xek04OC4zIDczLjhMNzMuNSA5My4yYy0xLjUgMS45LTMuNSAzLjEtNS43IDMuNWgtLjJjLS40LjEtLjguMS0xLjIuMS0uNiAwLTEuMS0uMS0xLjYtLjItMi4yLS40LTQuMi0xLjctNS42LTMuNUw0NC4zIDczLjljLTItMi42LTIuNS01LjQtMS40LTcuNy4xLS4xLjEtLjIuMi0uMiAxLjItMiAzLjUtMy4yIDYuNC0zLjJoNi42di01LjdjMC02LjggNC43LTEyIDEwLjktMTIgNC44IDAgOC41IDIuNiAxMC4zIDcuMi41IDEuMy0uMiAyLjctMS41IDMuMnMtMi44LS4xLTMuMy0xLjRjLTEuMS0yLjctMi45LTQtNS41LTQtMy41IDAtNiAzLTYgN3Y4LjFjMCAuNS0uMiAxLS42IDEuNC0uNi43LTEuNyAxLjEtMi42IDEuMWgtOC40Yy0xLjMgMC0yIC40LTIuMS43LS4yLjQgMCAxLjMuOSAyLjRMNjMuMSA5MGMuOSAxLjIgMi4xIDEuOCAzLjMgMS44czIuMy0uNiAzLjEtMS43bDE0LjgtMTkuM2MuOS0xLjEgMS4xLTIgLjktMi40LS4yLS4zLS45LS43LTIuMS0uN2gtNy42Yy0uOSAwLTEuNy0uNS0yLjEtMS4yLS4zLS40LS40LS44LS40LTEuMyAwLTEuNCAxLjEtMi41IDIuNS0yLjVoNy42YzMuMSAwIDUuNSAxLjMgNi42IDMuNWwuMy43Yy43IDIuMS4xIDQuNi0xLjcgNi45eiIgZmlsbD0iI2ZmZiIvPjwvZz48Zz48cGF0aCBkPSJNMCAxMDAgUTY0IDExNSAxMjggMTAwIEwxMjggMTI4IEwwIDEyOCBaIiBmaWxsPSIjRDMyRjJGIi8+PHBhdGggZD0iTTAgMTAwIFE2NCAxMTUgMTI4IDEwMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2dvbGRHcmFkaWVudCkiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjY0IiB5PSIxMjEiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9InVybCgjZ29sZEdyYWRpZW50KSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgc3R5bGU9InRleHQtc2hhZG93OiAwcHggMXB4IDJweCByZ2JhKDAsMCwwLDAuMyk7Ij7liIYg5LiNIOi1t+OAgOe6ryDpnaAg54ixPC90ZXh0PjwvZz48L3N2Zz4="),
 		mhandler: GM_info.scriptHandler,
 		mversion: GM_info.version,
@@ -228,7 +232,7 @@
 				account: "https://pic.rmb.bdstatic.com/bjh/8b9e14345b3cdf96aedac2f3971adcb02681.png"
 			},
 			dom: {
-				footer: `o(≧▽≦)o 十分感谢您的支持！来给此项目一个 <a href="https://github.com/hmjz100/LinkSwift" target="_blank" class="pl-a" data-no-instant="1"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-star"></use></svg>Star</a> 吧~`,
+				footer: `o(≧▽≦)o 十分感谢您的支持！来给此项目一个 <a href="https://github.com/kforeverkk/Panlink" target="_blank" class="pl-a" data-no-instant="1"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-star"></use></svg>Star</a> 吧~`,
 				method: {
 					api: {
 						title: "API 下载",
@@ -990,7 +994,7 @@
 				request = base.xmlHttpRequest({
 					method: "POST", url, headers, data, responseType: type, anonymous: false,
 					onloadstart: () => {
-						base.console.info("【LinkSwift】Post(start)\n请求地址：" + url + "\n请求数据：", _data, "\n请求头部：", base.standHeaders(headers, false, false, true));
+						base.console.info("【Panlink】Post(start)\n请求地址：" + url + "\n请求数据：", _data, "\n请求头部：", base.standHeaders(headers, false, false, true));
 					},
 					onload: (res) => {
 						// 转换 Headers 到 Object
@@ -998,7 +1002,7 @@
 						res.responseHeaders = base.standHeaders(typeof rawHeaders === 'string' ? rawHeaders.trim() : "", false, false, true);
 
 						if (type === "blob") {
-							base.console.info("【LinkSwift】Post(load) Blob\n请求地址：" + url + "\n请求数据：", _data, "\n请求结果：", res);
+							base.console.info("【Panlink】Post(load) Blob\n请求地址：" + url + "\n请求数据：", _data, "\n请求结果：", res);
 							resolve(res);
 							return;
 						}
@@ -1014,13 +1018,13 @@
 							if (this.isType(res.response) === "object") res.responseDecode = res.response;
 						}
 
-						base.console.info("【LinkSwift】Post(load)\n请求地址：" + url + "\n请求数据：", _data, "\n请求头部：", base.standHeaders(headers, false, false, true), "\n请求结果：", res);
+						base.console.info("【Panlink】Post(load)\n请求地址：" + url + "\n请求数据：", _data, "\n请求头部：", base.standHeaders(headers, false, false, true), "\n请求结果：", res);
 						resolve(full ? res : res.responseDecode ?? res.response ?? res.responseText);
 					},
 					onerror: (error) => {
 						let msg = "请求失败";
 						if (error && typeof error === "object") msg += ": " + JSON.stringify(error, null, 2);
-						base.console.error("【LinkSwift】Post(error)\n请求出现错误，可能是网络问题。", error);
+						base.console.error("【Panlink】Post(error)\n请求出现错误，可能是网络问题。", error);
 						reject(new Error(msg));
 					}
 				});
@@ -1050,7 +1054,7 @@
 				request = base.xmlHttpRequest({
 					method: "GET", url, headers, responseType: type, anonymous: false,
 					onloadstart: () => {
-						base.console.info("【LinkSwift】Get(start)\n请求地址：" + url + "\n请求头部：", base.standHeaders(headers, false, false, true));
+						base.console.info("【Panlink】Get(start)\n请求地址：" + url + "\n请求头部：", base.standHeaders(headers, false, false, true));
 					},
 					onload: (res) => {
 						// 转换 Headers 到 Object
@@ -1058,7 +1062,7 @@
 						res.responseHeaders = base.standHeaders(typeof rawHeaders === 'string' ? rawHeaders.trim() : "", false, false, true);
 
 						if (type === "blob") {
-							base.console.info("【LinkSwift】Get(load) Blob\n请求地址：" + url, "\n请求结果：", res);
+							base.console.info("【Panlink】Get(load) Blob\n请求地址：" + url, "\n请求结果：", res);
 							resolve(res);
 							return;
 						}
@@ -1071,13 +1075,13 @@
 							if (this.isType(res.response) === "object") res.responseDecode = res.response;
 						}
 
-						base.console.info("【LinkSwift】Get(load)\n请求地址：" + url + "\n请求头部：", headers, "\n请求结果：", res);
+						base.console.info("【Panlink】Get(load)\n请求地址：" + url + "\n请求头部：", headers, "\n请求结果：", res);
 						resolve(res.responseDecode ?? res.response ?? res.responseText);
 					},
 					onerror: (error) => {
 						let msg = "请求失败";
 						if (error && typeof error === "object") msg += ": " + JSON.stringify(error, null, 2);
-						base.console.error("【LinkSwift】Get(error)\n请求出现错误，可能是网络问题。", error);
+						base.console.error("【Panlink】Get(error)\n请求出现错误，可能是网络问题。", error);
 						reject(new Error(msg));
 					}
 				});
@@ -1105,7 +1109,7 @@
 				const request = base.xmlHttpRequest({
 					method: method.toUpperCase(), url, headers, anonymous: false, nocache: true, revalidate: true,
 					onloadstart: () => {
-						base.console.info(`【LinkSwift】Head${usingGET ? " Get" : ""}(start)\n请求地址：${url}\n请求头部：`, base.standHeaders(headers, false, false, true));
+						base.console.info(`【Panlink】Head${usingGET ? " Get" : ""}(start)\n请求地址：${url}\n请求头部：`, base.standHeaders(headers, false, false, true));
 					},
 					onload(res) {
 						if (!_aborted) {
@@ -1113,7 +1117,7 @@
 							const rawHeaders = res.responseHeaders || (request?.getAllResponseHeaders?.() || "") || "";
 							res.responseHeaders = base.standHeaders(typeof rawHeaders === 'string' ? rawHeaders.trim() : "", false, false, true);
 
-							base.console.info(`【LinkSwift】Head${usingGET ? " Get" : ""}(load)\n请求地址：${res.finalUrl}\n响应状态：${res.status}\n响应内容：`, res);
+							base.console.info(`【Panlink】Head${usingGET ? " Get" : ""}(load)\n请求地址：${res.finalUrl}\n响应状态：${res.status}\n响应内容：`, res);
 
 							// 如果：没用 GET & 没回 Range & 非成功返回 --> 用 HEADERS_RECEIVED 适配
 							if (!usingGET && !res.responseHeaders.hasOwnProperty("Range") && !(res.status >= 200 && res.status < 400)) {
@@ -1133,7 +1137,7 @@
 							const rawHeaders = res.responseHeaders || (request?.getAllResponseHeaders?.() || "") || "";
 							res.responseHeaders = base.standHeaders(typeof rawHeaders === 'string' ? rawHeaders.trim() : "", false, false, true);
 
-							base.console.info(`【LinkSwift】Head${usingGET ? " Get" : ""}(load) RS2\n请求地址：${res.finalUrl}\n响应状态：${res.status}\n响应内容：`, res);
+							base.console.info(`【Panlink】Head${usingGET ? " Get" : ""}(load) RS2\n请求地址：${res.finalUrl}\n响应状态：${res.status}\n响应内容：`, res);
 
 							if (!usingGET && !res.responseHeaders.hasOwnProperty("Range") && !(res.status >= 200 && res.status < 400)) {
 								base.head(res.finalUrl, { ...headers, Range: "bytes=0-0" }, true).then(resolve).catch(reject);
@@ -1145,7 +1149,7 @@
 					},
 					onerror(error) {
 						if (!_aborted) {
-							base.console.error(`【LinkSwift】Head${usingGET ? " Get" : ""}(error)\n请求出现错误，可能是网络问题。`, error);
+							base.console.error(`【Panlink】Head${usingGET ? " Get" : ""}(error)\n请求出现错误，可能是网络问题。`, error);
 							reject(error);
 						}
 					}
@@ -1200,7 +1204,7 @@
 			this.download.taskCount = this.download.taskCount || 0; // 当前正在运行的 download 任务数
 			const global_maxThreads = 30; // 整个允许的最大并发数
 
-			if (extra) base.console.info(`【LinkSwift】Download\n收到数据：`, extra);
+			if (extra) base.console.info(`【Panlink】Download\n收到数据：`, extra);
 			if (!extra || !extra.index || !extra.name || !extra.size) throw new Error("extra 缺少内容。");
 
 			const status = {
@@ -1246,7 +1250,7 @@
 						const supportRange = finalHead.status == 206 && (responseHeaders?.["Accept-Ranges"]?.includes("bytes") || responseHeaders?.["Content-Range"]?.includes("bytes"));
 
 						if (!!supportRange || size > 0) {
-							base.console.info(`【LinkSwift】Download(Start)\n文件名称：${extra.name}\n断点续传：支持`);
+							base.console.info(`【Panlink】Download(Start)\n文件名称：${extra.name}\n断点续传：支持`);
 
 							const maxRetry = extra.retry || 10;
 							let index = 0;
@@ -1535,10 +1539,10 @@
 				base.xmlHttpRequest({
 					method: "POST", url, headers: {}, data: JSON.stringify(rpcData), responseType: "json", anonymous: false,
 					onloadstart() {
-						base.console.info("【LinkSwift】Post(start) Aria2Test\n请求地址：" + url + "\n请求内容：", rpcData);
+						base.console.info("【Panlink】Post(start) Aria2Test\n请求地址：" + url + "\n请求内容：", rpcData);
 					},
 					onload(res) {
-						base.console.info("【LinkSwift】Post(load) Aria2Test\n请求地址：" + url + "\n请求结果：", res);
+						base.console.info("【Panlink】Post(load) Aria2Test\n请求地址：" + url + "\n请求结果：", res);
 						if (!res.response) return resolve("fail");
 						if (res.response?.error) {
 							resolve("fail");
@@ -1547,7 +1551,7 @@
 						}
 					},
 					onerror(error) {
-						base.console.error("【LinkSwift】Post(error) Aria2Test\n请求失败", error);
+						base.console.error("【Panlink】Post(error) Aria2Test\n请求失败", error);
 						resolve("fail");
 					},
 				});
@@ -1569,15 +1573,15 @@
 				base.xmlHttpRequest({
 					method: "POST", url, headers: {}, data: new Date().getTime(), responseType: "text", anonymous: false,
 					onloadstart() {
-						base.console.info("【LinkSwift】Post(start) ABDMTest\n请求地址：" + url + "\n请求内容：", new Date().getTime());
+						base.console.info("【Panlink】Post(start) ABDMTest\n请求地址：" + url + "\n请求内容：", new Date().getTime());
 					},
 					onload(res) {
-						base.console.info("【LinkSwift】Post(load) ABDMTest\n请求地址：" + url + "\n请求结果：", res);
+						base.console.info("【Panlink】Post(load) ABDMTest\n请求地址：" + url + "\n请求结果：", res);
 						if (!res.response || res.response !== "pong") return resolve("fail");
 						resolve("success");
 					},
 					onerror(error) {
-						base.console.error("【LinkSwift】Post(error) ABDMTest\n请求失败", error);
+						base.console.error("【Panlink】Post(error) ABDMTest\n请求失败", error);
 						resolve("fail");
 					},
 				});
@@ -1601,7 +1605,7 @@
 				if (!cleanPath.startsWith("/")) cleanPath = `/${cleanPath}`;
 				const cleanToken = String(token ?? "").trim();
 				if (!cleanDomain || !cleanPort || !cleanToken) {
-					base.console.error("【LinkSwift】MDMTest\n参数不完整：服务主机、端口与服务密钥（Secret）均为必填项");
+					base.console.error("【Panlink】MDMTest\n参数不完整：服务主机、端口与服务密钥（Secret）均为必填项");
 					return resolve("fail");
 				}
 				const url = `${cleanDomain}:${cleanPort}${cleanPath}`;
@@ -1619,27 +1623,27 @@
 					responseType: "json",
 					anonymous: false,
 					onloadstart() {
-						base.console.info("【LinkSwift】Post(start) MDMTest\n请求地址：" + url + "\n请求内容：", { ...rpcData, params: ["token:***"] });
+						base.console.info("【Panlink】Post(start) MDMTest\n请求地址：" + url + "\n请求内容：", { ...rpcData, params: ["token:***"] });
 					},
 					onload(res) {
 						let body = res.response;
 						if (!body && res.responseText) {
 							try { body = JSON.parse(res.responseText); } catch { }
 						}
-						base.console.info("【LinkSwift】Post(load) MDMTest\n请求地址：" + url + "\n状态码：" + res.status + "\n请求结果：", body ?? res.responseText);
+						base.console.info("【Panlink】Post(load) MDMTest\n请求地址：" + url + "\n状态码：" + res.status + "\n请求结果：", body ?? res.responseText);
 						if (!body || body.error || !body.result) {
 							if (res.status === 403) {
-								base.console.error("【LinkSwift】MDMTest\n请求被拒绝 (HTTP 403)：请在 MDM 的 Options → Remote → aria2 RPC 中勾选 \"Let web pages use it\"");
+								base.console.error("【Panlink】MDMTest\n请求被拒绝 (HTTP 403)：请在 MDM 的 Options → Remote → aria2 RPC 中勾选 \"Let web pages use it\"");
 							} else if (body?.error?.message) {
-								base.console.error("【LinkSwift】MDMTest\n接口返回错误：", body.error.message);
+								base.console.error("【Panlink】MDMTest\n接口返回错误：", body.error.message);
 							}
 							return resolve("fail");
 						}
-						base.console.info("【LinkSwift】MDMTest\n已连接：", body.result?.server || body.result?.version || "MDM");
+						base.console.info("【Panlink】MDMTest\n已连接：", body.result?.server || body.result?.version || "MDM");
 						resolve("success");
 					},
 					onerror(error) {
-						base.console.error("【LinkSwift】Post(error) MDMTest\n请求失败", error);
+						base.console.error("【Panlink】Post(error) MDMTest\n请求失败", error);
 						resolve("fail");
 					},
 				});
@@ -2320,7 +2324,7 @@
 					}
 				}
 			} catch (e) {
-				base.console.error("【LinkSwift】配置迁移失败:", e);
+				base.console.error("【Panlink】配置迁移失败:", e);
 			}
 		},
 
@@ -2540,7 +2544,7 @@
 				allowOutsideClick: false,
 				showCloseButton: true,
 				showConfirmButton: false,
-				footer: `<p><a href="&#104;&#116;&#116;&#112;&#115;&#58;&#47;&#47;&#103;&#105;&#116;&#104;&#117;&#98;&#46;&#99;&#111;&#109;&#47;&#104;&#109;&#106;&#122;&#49;&#48;&#48;&#47;&#76;&#105;&#110;&#107;&#83;&#119;&#105;&#102;&#116;" target="_blank" class="pl-a"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-star"></use></svg>&#76;&#105;&#110;&#107;&#83;&#119;&#105;&#102;&#116;</a>&#32;&#30001;&#32;<a href="&#104;&#116;&#116;&#112;&#115;&#58;&#47;&#47;&#103;&#105;&#116;&#104;&#117;&#98;&#46;&#99;&#111;&#109;&#47;&#104;&#109;&#106;&#122;&#49;&#48;&#48;" target="_blank" class="pl-a">&#104;&#109;&#106;&#122;&#49;&#48;&#48;</a>&#32;&#21046;&#20316;</p><p>${config.base.dom.footer}</p>`,
+				footer: `<p><a href="https://github.com/kforeverkk/Panlink" target="_blank" class="pl-a"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-star"></use></svg>Panlink</a> 由 <a href="https://github.com/kforeverkk" target="_blank" class="pl-a">kforeverkk</a> 维护（基于 <a href="https://github.com/hmjz100/LinkSwift" target="_blank" class="pl-a">LinkSwift</a> &amp; <a href="https://github.com/xndeye/115-minus" target="_blank" class="pl-a">115-minus</a>）</p><p>${config.base.dom.footer}</p>`,
 				didOpen: (toast) => {
 					const element = $(toast);
 					if (target?.data?.().some(key => key.startsWith("backTo"))) element.find(".swal2-close").addClass(`${mount} tip`).attr("data-title", "返回上页").css({ "left": "10px", "right": "auto" }).text("◃");
@@ -2610,7 +2614,7 @@
 				allowOutsideClick: false,
 				showCloseButton: true,
 				showConfirmButton: false,
-				footer: `<p><a href="&#104;&#116;&#116;&#112;&#115;&#58;&#47;&#47;&#103;&#105;&#116;&#104;&#117;&#98;&#46;&#99;&#111;&#109;&#47;&#104;&#109;&#106;&#122;&#49;&#48;&#48;&#47;&#76;&#105;&#110;&#107;&#83;&#119;&#105;&#102;&#116;" target="_blank" class="pl-a"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-star"></use></svg>&#76;&#105;&#110;&#107;&#83;&#119;&#105;&#102;&#116;</a>&#32;&#30001;&#32;<a href="&#104;&#116;&#116;&#112;&#115;&#58;&#47;&#47;&#103;&#105;&#116;&#104;&#117;&#98;&#46;&#99;&#111;&#109;&#47;&#104;&#109;&#106;&#122;&#49;&#48;&#48;" target="_blank" class="pl-a">&#104;&#109;&#106;&#122;&#49;&#48;&#48;</a>&#32;&#21046;&#20316;</p><p>${config.base.dom.footer}</p>`,
+				footer: `<p><a href="https://github.com/kforeverkk/Panlink" target="_blank" class="pl-a"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-star"></use></svg>Panlink</a> 由 <a href="https://github.com/kforeverkk" target="_blank" class="pl-a">kforeverkk</a> 维护（基于 <a href="https://github.com/hmjz100/LinkSwift" target="_blank" class="pl-a">LinkSwift</a> &amp; <a href="https://github.com/xndeye/115-minus" target="_blank" class="pl-a">115-minus</a>）</p><p>${config.base.dom.footer}</p>`,
 				didOpen: (toast) => {
 					const element = $(toast);
 					if (Object.keys(target.data()).some(key => key.startsWith("backTo"))) element.find(".swal2-close").addClass(`${mount} tip`).attr("data-title", "返回上页").css({ "left": "10px", "right": "auto" }).text("◃");
@@ -2679,7 +2683,7 @@
 				allowOutsideClick: false,
 				showCloseButton: true,
 				showConfirmButton: false,
-				footer: `<p><a href="&#104;&#116;&#116;&#112;&#115;&#58;&#47;&#47;&#103;&#105;&#116;&#104;&#117;&#98;&#46;&#99;&#111;&#109;&#47;&#104;&#109;&#106;&#122;&#49;&#48;&#48;&#47;&#76;&#105;&#110;&#107;&#83;&#119;&#105;&#102;&#116;" target="_blank" class="pl-a"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-star"></use></svg>&#76;&#105;&#110;&#107;&#83;&#119;&#105;&#102;&#116;</a>&#32;&#30001;&#32;<a href="&#104;&#116;&#116;&#112;&#115;&#58;&#47;&#47;&#103;&#105;&#116;&#104;&#117;&#98;&#46;&#99;&#111;&#109;&#47;&#104;&#109;&#106;&#122;&#49;&#48;&#48;" target="_blank" class="pl-a">&#104;&#109;&#106;&#122;&#49;&#48;&#48;</a>&#32;&#21046;&#20316;</p><p>${config.base.dom.footer}</p>`,
+				footer: `<p><a href="https://github.com/kforeverkk/Panlink" target="_blank" class="pl-a"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-star"></use></svg>Panlink</a> 由 <a href="https://github.com/kforeverkk" target="_blank" class="pl-a">kforeverkk</a> 维护（基于 <a href="https://github.com/hmjz100/LinkSwift" target="_blank" class="pl-a">LinkSwift</a> &amp; <a href="https://github.com/xndeye/115-minus" target="_blank" class="pl-a">115-minus</a>）</p><p>${config.base.dom.footer}</p>`,
 				didOpen: (toast) => {
 					const element = $(toast);
 					if (Object.keys(target.data()).some(key => key.startsWith("backTo"))) element.find(".swal2-close").addClass(`${mount} tip`).attr("data-title", "返回上页").css({ "left": "10px", "right": "auto" }).text("◃");
@@ -2755,7 +2759,7 @@
 				allowOutsideClick: false,
 				showCloseButton: true,
 				showConfirmButton: false,
-				footer: `<p><a href="&#104;&#116;&#116;&#112;&#115;&#58;&#47;&#47;&#103;&#105;&#116;&#104;&#117;&#98;&#46;&#99;&#111;&#109;&#47;&#104;&#109;&#106;&#122;&#49;&#48;&#48;&#47;&#76;&#105;&#110;&#107;&#83;&#119;&#105;&#102;&#116;" target="_blank" class="pl-a"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-star"></use></svg>&#76;&#105;&#110;&#107;&#83;&#119;&#105;&#102;&#116;</a>&#32;&#30001;&#32;<a href="&#104;&#116;&#116;&#112;&#115;&#58;&#47;&#47;&#103;&#105;&#116;&#104;&#117;&#98;&#46;&#99;&#111;&#109;&#47;&#104;&#109;&#106;&#122;&#49;&#48;&#48;" target="_blank" class="pl-a">&#104;&#109;&#106;&#122;&#49;&#48;&#48;</a>&#32;&#21046;&#20316;</p><p>${config.base.dom.footer}</p>`,
+				footer: `<p><a href="https://github.com/kforeverkk/Panlink" target="_blank" class="pl-a"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-star"></use></svg>Panlink</a> 由 <a href="https://github.com/kforeverkk" target="_blank" class="pl-a">kforeverkk</a> 维护（基于 <a href="https://github.com/hmjz100/LinkSwift" target="_blank" class="pl-a">LinkSwift</a> &amp; <a href="https://github.com/xndeye/115-minus" target="_blank" class="pl-a">115-minus</a>）</p><p>${config.base.dom.footer}</p>`,
 				didOpen: (toast) => {
 					const element = $(toast);
 					if (Object.keys(target.data()).some(key => key.startsWith("backTo"))) element.find(".swal2-close").addClass(`${mount} tip`).attr("data-title", "返回上页").css({ "left": "10px", "right": "auto" }).text("◃");
@@ -2826,7 +2830,7 @@
 				allowOutsideClick: false,
 				showCloseButton: true,
 				showConfirmButton: false,
-				footer: `<p><a href="&#104;&#116;&#116;&#112;&#115;&#58;&#47;&#47;&#103;&#105;&#116;&#104;&#117;&#98;&#46;&#99;&#111;&#109;&#47;&#104;&#109;&#106;&#122;&#49;&#48;&#48;&#47;&#76;&#105;&#110;&#107;&#83;&#119;&#105;&#102;&#116;" target="_blank" class="pl-a"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-star"></use></svg>&#76;&#105;&#110;&#107;&#83;&#119;&#105;&#102;&#116;</a>&#32;&#30001;&#32;<a href="&#104;&#116;&#116;&#112;&#115;&#58;&#47;&#47;&#103;&#105;&#116;&#104;&#117;&#98;&#46;&#99;&#111;&#109;&#47;&#104;&#109;&#106;&#122;&#49;&#48;&#48;" target="_blank" class="pl-a">&#104;&#109;&#106;&#122;&#49;&#48;&#48;</a>&#32;&#21046;&#20316;</p><p>${config.base.dom.footer}</p>`,
+				footer: `<p><a href="https://github.com/kforeverkk/Panlink" target="_blank" class="pl-a"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-star"></use></svg>Panlink</a> 由 <a href="https://github.com/kforeverkk" target="_blank" class="pl-a">kforeverkk</a> 维护（基于 <a href="https://github.com/hmjz100/LinkSwift" target="_blank" class="pl-a">LinkSwift</a> &amp; <a href="https://github.com/xndeye/115-minus" target="_blank" class="pl-a">115-minus</a>）</p><p>${config.base.dom.footer}</p>`,
 				didOpen: (toast) => {
 					const element = $(toast);
 					if (Object.keys(target.data()).some(key => key.startsWith("backTo"))) element.find(".swal2-close").addClass(`${mount} tip`).attr("data-title", "返回上页").css({ "left": "10px", "right": "auto" }).text("◃");
@@ -2907,7 +2911,7 @@
 				allowOutsideClick: false,
 				showCloseButton: true,
 				showConfirmButton: false,
-				footer: `<p><a href="&#104;&#116;&#116;&#112;&#115;&#58;&#47;&#47;&#103;&#105;&#116;&#104;&#117;&#98;&#46;&#99;&#111;&#109;&#47;&#104;&#109;&#106;&#122;&#49;&#48;&#48;&#47;&#76;&#105;&#110;&#107;&#83;&#119;&#105;&#102;&#116;" target="_blank" class="pl-a"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-star"></use></svg>&#76;&#105;&#110;&#107;&#83;&#119;&#105;&#102;&#116;</a>&#32;&#30001;&#32;<a href="&#104;&#116;&#116;&#112;&#115;&#58;&#47;&#47;&#103;&#105;&#116;&#104;&#117;&#98;&#46;&#99;&#111;&#109;&#47;&#104;&#109;&#106;&#122;&#49;&#48;&#48;" target="_blank" class="pl-a">&#104;&#109;&#106;&#122;&#49;&#48;&#48;</a>&#32;&#21046;&#20316;</p><p>${config.base.dom.footer}</p>`,
+				footer: `<p><a href="https://github.com/kforeverkk/Panlink" target="_blank" class="pl-a"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-star"></use></svg>Panlink</a> 由 <a href="https://github.com/kforeverkk" target="_blank" class="pl-a">kforeverkk</a> 维护（基于 <a href="https://github.com/hmjz100/LinkSwift" target="_blank" class="pl-a">LinkSwift</a> &amp; <a href="https://github.com/xndeye/115-minus" target="_blank" class="pl-a">115-minus</a>）</p><p>${config.base.dom.footer}</p>`,
 				didOpen: (toast) => {
 					const element = $(toast);
 					if (Object.keys(target.data()).some(key => key.startsWith("backTo"))) element.find(".swal2-close").addClass(`${mount} tip`).attr("data-title", "返回上页").css({ "left": "10px", "right": "auto" }).text("◃");
@@ -2989,7 +2993,7 @@
 				allowOutsideClick: false,
 				showCloseButton: true,
 				showConfirmButton: false,
-				footer: `<p><a href="&#104;&#116;&#116;&#112;&#115;&#58;&#47;&#47;&#103;&#105;&#116;&#104;&#117;&#98;&#46;&#99;&#111;&#109;&#47;&#104;&#109;&#106;&#122;&#49;&#48;&#48;&#47;&#76;&#105;&#110;&#107;&#83;&#119;&#105;&#102;&#116;" target="_blank" class="pl-a"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-star"></use></svg>&#76;&#105;&#110;&#107;&#83;&#119;&#105;&#102;&#116;</a>&#32;&#30001;&#32;<a href="&#104;&#116;&#116;&#112;&#115;&#58;&#47;&#47;&#103;&#105;&#116;&#104;&#117;&#98;&#46;&#99;&#111;&#109;&#47;&#104;&#109;&#106;&#122;&#49;&#48;&#48;" target="_blank" class="pl-a">&#104;&#109;&#106;&#122;&#49;&#48;&#48;</a>&#32;&#21046;&#20316;</p><p>${config.base.dom.footer}</p>`,
+				footer: `<p><a href="https://github.com/kforeverkk/Panlink" target="_blank" class="pl-a"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-star"></use></svg>Panlink</a> 由 <a href="https://github.com/kforeverkk" target="_blank" class="pl-a">kforeverkk</a> 维护（基于 <a href="https://github.com/hmjz100/LinkSwift" target="_blank" class="pl-a">LinkSwift</a> &amp; <a href="https://github.com/xndeye/115-minus" target="_blank" class="pl-a">115-minus</a>）</p><p>${config.base.dom.footer}</p>`,
 			});
 		},
 
@@ -3019,7 +3023,7 @@
 				html: debugInfo,
 				allowOutsideClick: false,
 				showCloseButton: true,
-				footer: `<p><a href="&#104;&#116;&#116;&#112;&#115;&#58;&#47;&#47;&#103;&#105;&#116;&#104;&#117;&#98;&#46;&#99;&#111;&#109;&#47;&#104;&#109;&#106;&#122;&#49;&#48;&#48;&#47;&#76;&#105;&#110;&#107;&#83;&#119;&#105;&#102;&#116;" target="_blank" class="pl-a"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-star"></use></svg>&#76;&#105;&#110;&#107;&#83;&#119;&#105;&#102;&#116;</a>&#32;&#30001;&#32;<a href="&#104;&#116;&#116;&#112;&#115;&#58;&#47;&#47;&#103;&#105;&#116;&#104;&#117;&#98;&#46;&#99;&#111;&#109;&#47;&#104;&#109;&#106;&#122;&#49;&#48;&#48;" target="_blank" class="pl-a">&#104;&#109;&#106;&#122;&#49;&#48;&#48;</a>&#32;&#21046;&#20316;</p><p>${config.base.dom.footer}</p>`,
+				footer: `<p><a href="https://github.com/kforeverkk/Panlink" target="_blank" class="pl-a"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-star"></use></svg>Panlink</a> 由 <a href="https://github.com/kforeverkk" target="_blank" class="pl-a">kforeverkk</a> 维护（基于 <a href="https://github.com/hmjz100/LinkSwift" target="_blank" class="pl-a">LinkSwift</a> &amp; <a href="https://github.com/xndeye/115-minus" target="_blank" class="pl-a">115-minus</a>）</p><p>${config.base.dom.footer}</p>`,
 			});
 		},
 
@@ -3042,9 +3046,21 @@
 					<p>风雨送春归，飞雪迎春到。已是悬崖百丈冰，犹有花枝俏。</p>
 					<p>俏也不争春，只把春来报。待到山花烂漫时，她在丛中笑。</p>
 				</blockquote>
-				<div>(ﾉ◕ヮ◕)ﾉ 遇到 Bug 要记得去 <a class="pl-a" href="https://github.com/hmjz100/LinkSwift/issues" target="_blank">Github 议题</a> 向我报告哦~</div>
-				<div>(o゜▽゜)o☆ 觉得好用？来一同完善本项目吧~ 欢迎提交<a class="pl-a" href="https://github.com/hmjz100/LinkSwift/pulls" target="_blank">拉取请求</a>为本项目做贡献~</div>
+				<div>(ﾉ◕ヮ◕)ﾉ 遇到 Bug 要记得去 <a class="pl-a" href="https://github.com/kforeverkk/Panlink/issues" target="_blank">Github 议题</a> 向我报告哦~</div>
+				<div>(o゜▽゜)o☆ 觉得好用？来一同完善本项目吧~ 欢迎提交<a class="pl-a" href="https://github.com/kforeverkk/Panlink/pulls" target="_blank">拉取请求</a>为本项目做贡献~</div>
 				<hr/>
+				<div class="block">
+					<name>v1.0.0</name>
+					<blockquote>
+						<p>基于 <a href="https://github.com/hmjz100/LinkSwift" target="_blank">hmjz100/LinkSwift</a> v1.1.4 独立发布 Panlink v1.0.0：</p>
+					</blockquote>
+					<div>
+						<p>1、新增 - 支持 Mister Download Manager (MDM) 内置 aria2 JSON-RPC 推送下载（独立配置、连接测试、批量串行推送，并置顶于全部网盘下拉菜单）；</p>
+						<p>2、新增 - 支持 115 网盘新版页面（<code>/storage/*</code>）直链获取与文件夹递归展开（移植自 <a href="https://github.com/xndeye/115-minus" target="_blank">xndeye/115-minus</a>，MIT）；</p>
+						<p>3、修复 - 替换触发 115 CSP 拦截的 <code>new Function</code> 调用，适配 Firefox Xray wrapper；</p>
+						<p>4、优化 - 适配 115 顶部工具栏与选区操作条双处挂载与样式，排除单行悬停栏误触。</p>
+					</div>
+				</div>
 				<div class="block">
 					<name>v1.1.4</name>
 					<blockquote>
@@ -3975,7 +3991,7 @@
 
 							const consoleMsg = msg.replaceAll("：<br/>", "：").replaceAll("<br/>", " ");
 							const consoleStack = (e instanceof Error && e.stack) ? e.stack?.split?.('\n')?.slice?.(1)?.join?.('\n') : "无堆栈信息";
-							base.console.error(`【LinkSwift】Error\n${consoleMsg}\n堆栈：\n${consoleStack}`);
+							base.console.error(`【Panlink】Error\n${consoleMsg}\n堆栈：\n${consoleStack}`);
 							return;
 						});
 					},
@@ -5009,7 +5025,8 @@ button.downloadSubtitle:disabled {
 					<p>
 						如果您喜欢这个脚本的话<br/>
 						请支持原版作者 <a class="${mount} anchor tip" target="_blank" href="https://www.youxiaohou.com" data-title='${config.base.service.account ? `的微信公众号……<br/><img style="width:250px" src="${config.base.service.account}">` : ""}'><svg class="pl-icon"><use xlink:href="#pl-icon-si-tampermonkey"></use></svg> 油小猴</a><br/>
-						并给此改版点个 <a class="${mount} anchor tip" target="_blank" href="https://github.com/hmjz100/LinkSwift/" data-title="来看看此项目的 Github 页面吧~"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-star"></use></svg> Star</a>？
+						以及上游项目 <a class="${mount} anchor tip" target="_blank" href="https://github.com/hmjz100/LinkSwift/" data-title="LinkSwift 上游仓库">LinkSwift</a> / <a class="${mount} anchor tip" target="_blank" href="https://github.com/xndeye/115-minus" data-title="115-minus 上游仓库">115-minus</a><br/>
+						并给 Panlink 点个 <a class="${mount} anchor tip" target="_blank" href="https://github.com/kforeverkk/Panlink" data-title="来看看 Panlink 的 Github 页面吧~"><svg class="pl-icon"><use xlink:href="#pl-icon-fa-star"></use></svg> Star</a>？
 					</p>
 					<p>脚本不仅能精简网盘界面<br/>点亮后还能修改多个网盘的主题色哦！</p>
 				</div><style>.pl-init-content p{margin:10px 0!important}</style>`,
@@ -5283,7 +5300,7 @@ button.downloadSubtitle:disabled {
 							$downing().find('[type="back"]').show();
 							$downing().find(".text").html(`下载完成~ 浏览器下载框应该弹出来了哦~`);
 						}).catch(async (error) => {
-							base.console.error("【LinkSwift】Download(load)", error);
+							base.console.error("【Panlink】Download(load)", error);
 							$downing().find('[type="stop"]').hide();
 							$downing().find('[type="back"]').show();
 							$downing().find(".progress-bar").css("--width", "100%");
@@ -5357,7 +5374,7 @@ button.downloadSubtitle:disabled {
 					// 错误信息和堆栈
 					const msg = (e instanceof Error) ? e.message : String(e || "未知错误");
 					const consoleStack = (e instanceof Error && e.stack) ? e.stack?.split?.('\n')?.slice?.(1)?.join?.('\n') : "无堆栈信息";
-					base.console.error(`【LinkSwift】Error\n${msg}\n堆栈：\n${consoleStack}`);
+					base.console.error(`【Panlink】Error\n${msg}\n堆栈：\n${consoleStack}`);
 					res = "fail";
 				}
 				if (res === "success") {
@@ -5915,7 +5932,7 @@ button.downloadSubtitle:disabled {
 						const data = {
 							"downloadSource": {
 								"name": filename,
-								"description": "LinkSwift",
+								"description": "Panlink",
 								"link": link,
 								"headers": headers
 							},
@@ -5949,7 +5966,7 @@ button.downloadSubtitle:disabled {
 							if (!cleanPath.startsWith("/")) cleanPath = `/${cleanPath}`;
 							const cleanToken = String(selected?.token ?? "").trim();
 							if (!cleanDomain || !cleanPort || !cleanToken) {
-								base.console.error("【LinkSwift】MDM 推送失败：请先配置 MDM 服务密钥（Secret）及地址");
+								base.console.error("【Panlink】MDM 推送失败：请先配置 MDM 服务密钥（Secret）及地址");
 								return "fail";
 							}
 							const cleanLine = (v) => String(v ?? "").replace(/[\r\n]+/g, " ").trim();
@@ -5998,10 +6015,10 @@ button.downloadSubtitle:disabled {
 							};
 							const res = await base.post(url, data, { "Accept": "application/json", "Content-Type": "application/json;charset=UTF-8" }, "json", false);
 							if (res && typeof res === "object" && res.result) return "success";
-							base.console.error("【LinkSwift】MDM 推送失败：", res?.error ?? res);
+							base.console.error("【Panlink】MDM 推送失败：", res?.error ?? res);
 							return "fail";
 						} catch (e) {
-							base.console.error("【LinkSwift】MDM 推送失败：", e);
+							base.console.error("【Panlink】MDM 推送失败：", e);
 							return "fail";
 						}
 					});
@@ -6271,7 +6288,7 @@ button.downloadSubtitle:disabled {
 					<div class="__yunguanjiaTips radio-tips" style="display:block;">
 						用电脑下载并登录最新百度网盘客户端，即自动完成添加。
 						<a href="//pan.baidu.com/download" target="_blank">下载百度网盘客户端</a>
-						<br/>由 <a href="https://github.com/hmjz100/LinkSwift/" target="_blank">LinkSwift</a> 修复该选项
+						<br/>由 <a href="https://github.com/kforeverkk/Panlink" target="_blank">Panlink</a> 修复该选项
 					</div>
 				</div>`);
 			}, true)
@@ -10066,7 +10083,7 @@ button.downloadSubtitle:disabled {
 			 * @author hmjz100
 			 * @description 来自【网盘智能识别助手】，有改动
 			 */
-			base.console.info(`%c %c LinkSwift\n一个基于 JavaScript 的网盘文件下载地址获取工具\n仓库：https://github.com/hmjz100/LinkSwift\n版本：${info.version}\n领域：${(window.self !== window.top ? "[iframe] " : "") + (document.title ? (document.title + " (" + location.origin + location.pathname + ")") : location.href)}`, `background:url(${info.icon}) center center no-repeat;background-size:12px;padding:3px`, `padding:2px`);
+			base.console.info(`%c %c Panlink\n一个基于 JavaScript 的网盘文件直链下载工具（基于 LinkSwift 与 115-minus 修改）\n仓库：https://github.com/kforeverkk/Panlink\n版本：${info.version}\n领域：${(window.self !== window.top ? "[iframe] " : "") + (document.title ? (document.title + " (" + location.origin + location.pathname + ")") : location.href)}`, `background:url(${info.icon}) center center no-repeat;background-size:12px;padding:3px`, `padding:2px`);
 
 			// 创建挂载点
 			const mountElem = $(`<${mount} class="${mount}" />`);

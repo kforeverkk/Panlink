@@ -1,6 +1,6 @@
 # Panlink
 
-> 本仓库为 [hmjz100/LinkSwift](https://github.com/hmjz100/LinkSwift)（AGPL-3.0-or-later）的个人二次修改版（保留原脚本 `@name` 与 `@namespace`，以便平滑覆盖现有用户脚本配置）。
+> 本仓库为 [hmjz100/LinkSwift](https://github.com/hmjz100/LinkSwift)（AGPL-3.0-or-later）的二次修改版，已独立命名为 **Panlink**（`@name`: `Panlink`，`@namespace`: `https://github.com/kforeverkk/Panlink`，版本 `1.0.0`）。若之前安装过原版 LinkSwift，请在脚本管理器中停用/删除旧版，并在 Panlink 中重新填写 MDM Secret。
 
 ## 来源与致谢
 
@@ -15,7 +15,7 @@
 
 ## 安装与 MDM 配置
 
-- 安装文件：`（改）网盘直链下载助手.user.js`（可直接导入 Tampermonkey / ScriptCat，或覆盖现有 LinkSwift 安装）。
+- 安装文件：[`Panlink.user.js`](./Panlink.user.js)（[一键安装 / Raw 地址](https://raw.githubusercontent.com/kforeverkk/Panlink/dev/Panlink.user.js)，支持在 Tampermonkey / ScriptCat 中自动检查更新）。
 - 打开 MDM：`Options` → `Remote` → `aria2 RPC...`，勾选 **Answer aria2 RPC calls**，点击 **Copy secret** 复制密钥并保存。
 - 在网盘页面打开「助手设置」→ **MDM 服务器**，粘贴 Secret 到「服务密钥」并点击「测试」；若浏览器控制台返回 `HTTP 403`，请在 MDM 中同时勾选 **Let web pages use it**。
 
